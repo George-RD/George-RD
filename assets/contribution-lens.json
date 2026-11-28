@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:57:35.867Z",
+  "generatedAt": "2026-11-28T20:13:52.081Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -11,7 +11,7 @@
     "focusStart": "2026-11-15",
     "focusEnd": "2026-11-28"
   },
-  "totalContributions": 20731,
+  "totalContributions": 20813,
   "metrics": {
     "activeDays": 13,
     "focusShare": 0,
@@ -96,7 +96,7 @@
       "repository": null,
       "event": null,
       "modelFamilies": {
-        "claude": 1737077,
+        "claude": 8423323,
         "gpt": 957412,
         "gemini": 0,
         "other": 5961211
@@ -300,8 +300,8 @@
       "repository": null,
       "event": null,
       "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
+        "claude": 269841779,
+        "gpt": 13202403,
         "gemini": 0,
         "other": 7027581
       },
@@ -326,10 +326,10 @@
       "repository": null,
       "event": null,
       "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
+        "claude": 441015431,
+        "gpt": 112728724,
         "gemini": 0,
-        "other": 8070792
+        "other": 89702781
       },
       "repositories": []
     },
@@ -365,10 +365,10 @@
       "repository": null,
       "event": null,
       "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
+        "claude": 338337503,
+        "gpt": 90525833,
         "gemini": 0,
-        "other": 11647780
+        "other": 162963634
       },
       "repositories": []
     },
@@ -378,23 +378,23 @@
       "repository": null,
       "event": null,
       "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
+        "claude": 503181832,
+        "gpt": 211353128,
         "gemini": 0,
-        "other": 10029745
+        "other": 61709682
       },
       "repositories": []
     },
     {
       "date": "2026-11-28",
-      "contributions": 4,
+      "contributions": 87,
       "repository": null,
       "event": null,
       "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
+        "claude": 323482671,
+        "gpt": 419368113,
         "gemini": 0,
-        "other": 7268355
+        "other": 40091374
       },
       "repositories": []
     },
