@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-11-28T20:13:52.081Z",
+  "generatedAt": "2026-11-29T07:37:49.922Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
     "tokscale": "https://tokscale.ai/u/George-RD"
   },
   "range": {
-    "overviewStart": "2025-11-23",
-    "overviewEnd": "2026-11-28",
-    "focusStart": "2026-11-15",
-    "focusEnd": "2026-11-28"
+    "overviewStart": "2025-11-30",
+    "overviewEnd": "2026-12-05",
+    "focusStart": "2026-11-16",
+    "focusEnd": "2026-11-29"
   },
-  "totalContributions": 20813,
+  "totalContributions": 20844,
   "metrics": {
     "activeDays": 13,
     "focusShare": 0,
     "topRepos": [],
     "focusDays": 14,
-    "streak": 8
+    "streak": 9
   },
   "focus": [
     {
@@ -387,27 +387,27 @@
     },
     {
       "date": "2026-11-28",
-      "contributions": 87,
+      "contributions": 95,
       "repository": null,
       "event": null,
       "modelFamilies": {
         "claude": 323482671,
         "gpt": 419368113,
         "gemini": 0,
-        "other": 40091374
+        "other": 40358517
       },
       "repositories": []
     },
     {
       "date": "2026-11-29",
-      "contributions": 0,
+      "contributions": 24,
       "repository": null,
       "event": null,
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
         "gemini": 0,
-        "other": 0
+        "other": 11663836
       },
       "repositories": []
     }
