@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:39:18.069Z",
+  "generatedAt": "2026-11-30T08:36:23.728Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -8,136 +8,18 @@
   "range": {
     "overviewStart": "2025-11-30",
     "overviewEnd": "2026-12-05",
-    "focusStart": "2026-11-16",
-    "focusEnd": "2026-11-29"
+    "focusStart": "2026-11-17",
+    "focusEnd": "2026-11-30"
   },
-  "totalContributions": 20856,
+  "totalContributions": 20857,
   "metrics": {
     "activeDays": 13,
     "focusShare": 0,
     "topRepos": [],
     "focusDays": 14,
-    "streak": 9
+    "streak": 10
   },
   "focus": [
-    {
-      "date": "2026-11-02",
-      "contributions": 0,
-      "repository": null,
-      "event": "explore",
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 8666918
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-11-03",
-      "contributions": 144,
-      "repository": "openspine",
-      "event": "merge",
-      "modelFamilies": {
-        "claude": 527569979,
-        "gpt": 200087584,
-        "gemini": 0,
-        "other": 34965394
-      },
-      "repositories": [
-        {
-          "name": "openspine",
-          "score": 10,
-          "commits": 2,
-          "merges": 4,
-          "reviews": 0,
-          "share": 1
-        }
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "contributions": 97,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 185212299,
-        "gpt": 21914166,
-        "gemini": 0,
-        "other": 15289706
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-11-05",
-      "contributions": 53,
-      "repository": "skills",
-      "event": "merge",
-      "modelFamilies": {
-        "claude": 51640050,
-        "gpt": 2179894,
-        "gemini": 0,
-        "other": 10372046
-      },
-      "repositories": [
-        {
-          "name": "skills",
-          "score": 3,
-          "commits": 1,
-          "merges": 1,
-          "reviews": 0,
-          "share": 1
-        }
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "contributions": 10,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 8423323,
-        "gpt": 957412,
-        "gemini": 0,
-        "other": 5961211
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-11-07",
-      "contributions": 0,
-      "repository": null,
-      "event": "explore",
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 14074531
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-11-08",
-      "contributions": 127,
-      "repository": "openspine",
-      "event": "merge",
-      "modelFamilies": {
-        "claude": 989503032,
-        "gpt": 444649493,
-        "gemini": 0,
-        "other": 52575808
-      },
-      "repositories": [
-        {
-          "name": "openspine",
-          "score": 24,
-          "commits": 8,
-          "merges": 8,
-          "reviews": 0,
-          "share": 1
-        }
-      ]
-    },
     {
       "date": "2026-11-09",
       "contributions": 86,
@@ -408,6 +290,97 @@
         "gpt": 0,
         "gemini": 0,
         "other": 12462660
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-11-30",
+      "contributions": 1,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 14210100
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-12-01",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-12-02",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-12-03",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-12-04",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-12-05",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-12-06",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
       },
       "repositories": []
     }
