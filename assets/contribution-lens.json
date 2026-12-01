@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:36:23.728Z",
+  "generatedAt": "2026-12-01T02:24:39.375Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -8,16 +8,16 @@
   "range": {
     "overviewStart": "2025-11-30",
     "overviewEnd": "2026-12-05",
-    "focusStart": "2026-11-17",
-    "focusEnd": "2026-11-30"
+    "focusStart": "2026-11-18",
+    "focusEnd": "2026-12-01"
   },
-  "totalContributions": 20857,
+  "totalContributions": 20943,
   "metrics": {
     "activeDays": 13,
     "focusShare": 0,
     "topRepos": [],
     "focusDays": 14,
-    "streak": 10
+    "streak": 11
   },
   "focus": [
     {
@@ -204,7 +204,7 @@
     },
     {
       "date": "2026-11-23",
-      "contributions": 50,
+      "contributions": 61,
       "repository": null,
       "event": null,
       "modelFamilies": {
@@ -243,7 +243,7 @@
     },
     {
       "date": "2026-11-26",
-      "contributions": 98,
+      "contributions": 104,
       "repository": null,
       "event": null,
       "modelFamilies": {
@@ -295,28 +295,23 @@
     },
     {
       "date": "2026-11-30",
-      "contributions": 1,
+      "contributions": 61,
       "repository": null,
       "event": null,
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
         "gemini": 0,
-        "other": 14210100
+        "other": 15554442
       },
       "repositories": []
     },
     {
       "date": "2026-12-01",
-      "contributions": 0,
+      "contributions": 10,
       "repository": null,
       "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 0
-      },
+      "modelFamilies": {},
       "repositories": []
     },
     {
