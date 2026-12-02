@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-01T02:24:32.492Z",
+  "generatedAt": "2026-12-02T02:50:39.720Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 181,
-    "totalTokens": 191196614607,
-    "totalCost": 74207.3479,
-    "activeDays": 265,
-    "submissions": 264,
-    "sessions": 84548
+    "rank": 182,
+    "totalTokens": 191203840155,
+    "totalCost": 74240.2397,
+    "activeDays": 266,
+    "submissions": 267,
+    "sessions": 84552
   },
   "month": {
-    "totalTokens": 12041610566,
-    "totalCost": 3291.1319000000003,
+    "totalTokens": 12040169196,
+    "totalCost": 3291.1662,
     "activeDays": 29,
     "contributions": 29
   },
@@ -43,20 +43,24 @@
     "kimi-for-coding",
     "k2p6",
     "deepseek-v4-flash:0731",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gpt-6-luna",
+    "gpt-6-sol-900k",
     "deepseek-v4.1-flash",
+    "gpt-6-luna-900k",
     "deepseek-v4.1-flash:1017",
     "claude-opus-4-6",
     "claude-haiku-4-5",
     "glm-5.3",
-    "gpt-6-luna",
-    "gpt-5.6-sol",
     "gpt-6.1-sol",
     "qwen3.8-max",
     "claude-opus-5-5",
     "gemini-3.8-flash",
     "claude-sonnet-5-5",
     "gpt-5.6-luna",
-    "gpt-5.6-terra",
     "claude-haiku-5-5",
     "google/gemma-3n-e4b",
     "qwen3-4b",
@@ -85,11 +89,9 @@
     "grok-4.6",
     "gemini-3.7-flash",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "gpt-6-astra",
     "tools/summaries",
     "claude-fable-5-1",
     "grok-4.7",
-    "gpt-6-sol",
     "gpt-6-astra-900k",
     "qwen3.8-27b",
     "dots-studio/dots-3-note-preview:free",
@@ -144,12 +146,10 @@
     "anthropic/claude-fable-5",
     "deepseek/deepseek-v4-flash:free",
     "gemini-3.6-flash-high",
-    "gpt-6-sol-900k",
     "glm-4.6",
     "glm-4.7",
     "kimi-k3",
     "deepseek-v4-pro:0813",
-    "gpt-6-luna-900k",
     "gpt-5.6-sol-900k"
   ],
   "topModels": [
@@ -180,11 +180,10 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-01T02:24:33.168Z",
-    "dataThrough": "2026-11-30",
-    "sourceUpdatedAt": "2026-11-30T20:40:13.751Z",
+    "generatedAt": "2026-12-02T02:50:40.376Z",
+    "dataThrough": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-01T20:43:13.573Z",
     "dates": [
-      "2026-11-01",
       "2026-11-02",
       "2026-11-03",
       "2026-11-04",
@@ -213,17 +212,18 @@
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "latestWindow": {
-      "start": "2026-11-24",
-      "end": "2026-11-30",
-      "totalTokens": 2194469543
+      "start": "2026-11-25",
+      "end": "2026-12-01",
+      "totalTokens": 2194771630
     },
     "previousWindow": {
-      "start": "2026-11-17",
-      "end": "2026-11-23",
-      "totalTokens": 1791228105
+      "start": "2026-11-18",
+      "end": "2026-11-24",
+      "totalTokens": 1249604655
     },
     "leadingModel": "claude-opus-5-5",
     "fastestRiser": "gpt-6.1-terra",
@@ -231,13 +231,12 @@
       {
         "model": "claude-opus-5-5",
         "recentTokens": 702542473,
-        "priorTokens": 1059834552,
-        "recentShare": 0.3201422754947755,
-        "priorShare": 0.5916803946083684,
-        "deltaPercentagePoints": -27.153811911359295,
+        "priorTokens": 591439656,
+        "recentShare": 0.3200982113113974,
+        "priorShare": 0.47330141867949427,
+        "deltaPercentagePoints": -15.32032073680969,
         "direction": "down",
         "series": [
-          0,
           0,
           335102194,
           124186457,
@@ -266,6 +265,7 @@
           407843545,
           272511811,
           0,
+          0,
           0
         ]
       },
@@ -273,12 +273,11 @@
         "model": "claude-fable-5-2",
         "recentTokens": 445813716,
         "priorTokens": 165042592,
-        "recentShare": 0.2031532938892103,
-        "priorShare": 0.09213934927623302,
-        "deltaPercentagePoints": 11.101394461297728,
+        "recentShare": 0.20312533199638633,
+        "priorShare": 0.13207584602027592,
+        "deltaPercentagePoints": 7.104948597611041,
         "direction": "up",
         "series": [
-          0,
           0,
           0,
           0,
@@ -307,6 +306,7 @@
           89555754,
           47461401,
           0,
+          0,
           0
         ]
       },
@@ -314,12 +314,11 @@
         "model": "gpt-6.2-sol",
         "recentTokens": 346880344,
         "priorTokens": 40991789,
-        "recentShare": 0.15807024759422691,
-        "priorShare": 0.022884739741173277,
-        "deltaPercentagePoints": 13.518550785305363,
+        "recentShare": 0.15804849090381218,
+        "priorShare": 0.03280380625662762,
+        "deltaPercentagePoints": 12.524468464718455,
         "direction": "up",
         "series": [
-          0,
           0,
           0,
           0,
@@ -348,6 +347,7 @@
           88128444,
           203365835,
           0,
+          0,
           0
         ]
       },
@@ -355,12 +355,11 @@
         "model": "gpt-6.1-terra",
         "recentTokens": 329746347,
         "priorTokens": 240602,
-        "recentShare": 0.15026243952751,
-        "priorShare": 0.00013432236761381098,
-        "deltaPercentagePoints": 15.012811715989619,
+        "recentShare": 0.15024175749893395,
+        "priorShare": 0.0001925424965706454,
+        "deltaPercentagePoints": 15.004921500236332,
         "direction": "up",
         "series": [
-          0,
           0,
           0,
           0,
@@ -389,19 +388,19 @@
           110070317,
           215881359,
           0,
+          0,
           0
         ]
       },
       {
         "model": "qwen3.8-max",
         "recentTokens": 235743242,
-        "priorTokens": 88134764,
-        "recentShare": 0.10742607148592356,
-        "priorShare": 0.049203540159950765,
-        "deltaPercentagePoints": 5.82225313259728,
+        "priorTokens": 84008776,
+        "recentShare": 0.1074112854283614,
+        "priorShare": 0.0672282834925899,
+        "deltaPercentagePoints": 4.01830019357715,
         "direction": "up",
         "series": [
-          0,
           0,
           29456431,
           10446549,
@@ -430,15 +429,16 @@
           51679937,
           32747451,
           0,
+          0,
           0
         ]
       }
     ]
   },
-  "updatedAt": "2026-11-30T20:40:13.751Z",
+  "updatedAt": "2026-12-01T20:43:13.573Z",
   "sourceFreshness": {
-    "dataThrough": "2026-11-30",
-    "sourceUpdatedAt": "2026-11-30T20:40:13.751Z",
-    "generatedAt": "2026-12-01T02:24:33.168Z"
+    "dataThrough": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-01T20:43:13.573Z",
+    "generatedAt": "2026-12-02T02:50:40.376Z"
   }
 }

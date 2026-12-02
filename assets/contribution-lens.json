@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:24:39.375Z",
+  "generatedAt": "2026-12-02T02:50:46.452Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -8,16 +8,16 @@
   "range": {
     "overviewStart": "2025-11-30",
     "overviewEnd": "2026-12-05",
-    "focusStart": "2026-11-18",
-    "focusEnd": "2026-12-01"
+    "focusStart": "2026-11-19",
+    "focusEnd": "2026-12-02"
   },
-  "totalContributions": 20943,
+  "totalContributions": 20976,
   "metrics": {
-    "activeDays": 13,
+    "activeDays": 12,
     "focusShare": 0,
     "topRepos": [],
     "focusDays": 14,
-    "streak": 11
+    "streak": 0
   },
   "focus": [
     {
@@ -308,10 +308,15 @@
     },
     {
       "date": "2026-12-01",
-      "contributions": 10,
+      "contributions": 43,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 7225548
+      },
       "repositories": []
     },
     {
@@ -319,12 +324,7 @@
       "contributions": 0,
       "repository": null,
       "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 0
-      },
+      "modelFamilies": {},
       "repositories": []
     },
     {
