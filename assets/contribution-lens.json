@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:00:39.328Z",
+  "generatedAt": "2026-12-04T20:57:45.317Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -11,7 +11,7 @@
     "focusStart": "2026-11-21",
     "focusEnd": "2026-12-04"
   },
-  "totalContributions": 21314,
+  "totalContributions": 21316,
   "metrics": {
     "activeDays": 14,
     "focusShare": 0,
@@ -25,7 +25,12 @@
       "contributions": 86,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 624309318,
+        "gpt": 330446514,
+        "gemini": 0,
+        "other": 32274098
+      },
       "repositories": []
     },
     {
@@ -33,7 +38,12 @@
       "contributions": 60,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 228577904,
+        "gpt": 72551803,
+        "gemini": 0,
+        "other": 44092344
+      },
       "repositories": []
     },
     {
@@ -41,7 +51,12 @@
       "contributions": 48,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 472791426,
+        "gpt": 341495219,
+        "gemini": 0,
+        "other": 28421888
+      },
       "repositories": []
     },
     {
@@ -49,7 +64,12 @@
       "contributions": 74,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 462275051,
+        "gpt": 466090808,
+        "gemini": 0,
+        "other": 138479400
+      },
       "repositories": []
     },
     {
@@ -57,7 +77,12 @@
       "contributions": 103,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 766668222,
+        "gpt": 39539041,
+        "gemini": 0,
+        "other": 109623839
+      },
       "repositories": []
     },
     {
@@ -65,7 +90,12 @@
       "contributions": 58,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 869694511,
+        "gpt": 5381389,
+        "gemini": 0,
+        "other": 111991897
+      },
       "repositories": []
     },
     {
@@ -73,7 +103,12 @@
       "contributions": 21,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 320282734,
+        "gpt": 4675916,
+        "gemini": 0,
+        "other": 6917217
+      },
       "repositories": []
     },
     {
@@ -81,7 +116,12 @@
       "contributions": 10,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 5289533
+      },
       "repositories": []
     },
     {
@@ -89,7 +129,12 @@
       "contributions": 54,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 521713030,
+        "gpt": 16264631,
+        "gemini": 0,
+        "other": 10569250
+      },
       "repositories": []
     },
     {
@@ -97,7 +142,12 @@
       "contributions": 22,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 159409765,
+        "gpt": 103344186,
+        "gemini": 0,
+        "other": 15481656
+      },
       "repositories": []
     },
     {
@@ -105,15 +155,25 @@
       "contributions": 6,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 7538617
+      },
       "repositories": []
     },
     {
       "date": "2026-11-20",
       "contributions": 0,
       "repository": null,
-      "event": null,
-      "modelFamilies": {},
+      "event": "explore",
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 10749969
+      },
       "repositories": []
     },
     {
@@ -121,7 +181,12 @@
       "contributions": 19,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 269841779,
+        "gpt": 13202403,
+        "gemini": 0,
+        "other": 7027581
+      },
       "repositories": []
     },
     {
@@ -129,7 +194,12 @@
       "contributions": 2,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 12638302
+      },
       "repositories": []
     },
     {
@@ -137,7 +207,12 @@
       "contributions": 74,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 441015431,
+        "gpt": 112728724,
+        "gemini": 0,
+        "other": 89702781
+      },
       "repositories": []
     },
     {
@@ -145,7 +220,12 @@
       "contributions": 4,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 6923461
+      },
       "repositories": []
     },
     {
@@ -153,7 +233,12 @@
       "contributions": 3,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 8248067
+      },
       "repositories": []
     },
     {
@@ -161,7 +246,12 @@
       "contributions": 116,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 338337503,
+        "gpt": 90525833,
+        "gemini": 0,
+        "other": 162963634
+      },
       "repositories": []
     },
     {
@@ -169,7 +259,12 @@
       "contributions": 177,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 503181832,
+        "gpt": 211353128,
+        "gemini": 0,
+        "other": 61709682
+      },
       "repositories": []
     },
     {
@@ -177,7 +272,12 @@
       "contributions": 155,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 323482671,
+        "gpt": 419368113,
+        "gemini": 0,
+        "other": 40358517
+      },
       "repositories": []
     },
     {
@@ -185,7 +285,12 @@
       "contributions": 49,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 12462660
+      },
       "repositories": []
     },
     {
@@ -193,7 +298,12 @@
       "contributions": 101,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 15554442
+      },
       "repositories": []
     },
     {
@@ -201,7 +311,12 @@
       "contributions": 48,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 7225548
+      },
       "repositories": []
     },
     {
@@ -209,7 +324,12 @@
       "contributions": 111,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 13179409
+      },
       "repositories": []
     },
     {
@@ -217,15 +337,25 @@
       "contributions": 68,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 10234847
+      },
       "repositories": []
     },
     {
       "date": "2026-12-04",
-      "contributions": 2,
+      "contributions": 4,
       "repository": null,
       "event": null,
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 3120787
+      },
       "repositories": []
     },
     {
