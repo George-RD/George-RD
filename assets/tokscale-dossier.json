@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-03T07:39:08.244Z",
+  "generatedAt": "2026-12-04T08:00:32.061Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 190,
-    "totalTokens": 191225142035,
-    "totalCost": 74240.4783,
-    "activeDays": 268,
-    "submissions": 271,
-    "sessions": 84564
+    "rank": 193,
+    "totalTokens": 191227610513,
+    "totalCost": 74240.5605,
+    "activeDays": 269,
+    "submissions": 274,
+    "sessions": 84576
   },
   "month": {
-    "totalTokens": 11298848119,
-    "totalCost": 3111.607000000001,
+    "totalTokens": 11078900426,
+    "totalCost": 3044.4772000000007,
     "activeDays": 30,
     "contributions": 30
   },
@@ -42,9 +42,8 @@
     "kimi-k2.5",
     "kimi-for-coding",
     "k2p6",
-    "deepseek-v4-flash:0731",
-    "deepseek-v4.1-flash",
     "deepseek-v4.1-flash:1017",
+    "deepseek-v4.1-flash",
     "claude-opus-4-6",
     "claude-haiku-4-5",
     "glm-5.3",
@@ -71,6 +70,7 @@
     "gemini-2.5-flash",
     "gpt-5.2-codex",
     "deepseek-v4-flash-0731",
+    "deepseek-v4-flash:0731",
     "gpt-5.5",
     "claude-sonnet-4-6",
     "glm-5.2",
@@ -155,8 +155,8 @@
   "topModels": [
     {
       "model": "claude-opus-5-5",
-      "tokens": 5159368106,
-      "cost": 1435.3589414000003
+      "tokens": 5035181649,
+      "cost": 1378.3032820000003
     },
     {
       "model": "gpt-6-astra",
@@ -170,8 +170,8 @@
     },
     {
       "model": "gpt-6.1-sol",
-      "tokens": 1461952910,
-      "cost": 285.919627
+      "tokens": 1440807949,
+      "cost": 280.97615260000003
     },
     {
       "model": "gpt-6.2-sol",
@@ -180,11 +180,10 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-03T07:39:08.958Z",
-    "dataThrough": "2026-12-03",
-    "sourceUpdatedAt": "2026-12-03T04:47:13.168Z",
+    "generatedAt": "2026-12-04T08:00:32.712Z",
+    "dataThrough": "2026-12-04",
+    "sourceUpdatedAt": "2026-12-04T04:50:13.172Z",
     "dates": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-06",
       "2026-11-07",
@@ -213,31 +212,31 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "latestWindow": {
-      "start": "2026-11-27",
-      "end": "2026-12-03",
-      "totalTokens": 1615998473
+      "start": "2026-11-28",
+      "end": "2026-12-04",
+      "totalTokens": 842222309
     },
     "previousWindow": {
-      "start": "2026-11-20",
-      "end": "2026-11-26",
-      "totalTokens": 1563905468
+      "start": "2026-11-21",
+      "end": "2026-11-27",
+      "totalTokens": 2329400141
     },
     "leadingModel": "claude-opus-5-5",
     "fastestRiser": "gpt-6.1-terra",
     "models": [
       {
         "model": "claude-opus-5-5",
-        "recentTokens": 680355356,
-        "priorTokens": 582699259,
-        "recentShare": 0.42101237554820387,
-        "priorShare": 0.3725923790938494,
-        "deltaPercentagePoints": 4.841999645435447,
-        "direction": "up",
+        "recentTokens": 272511811,
+        "priorTokens": 990542804,
+        "recentShare": 0.3235628029416162,
+        "priorShare": 0.42523514383182137,
+        "deltaPercentagePoints": -10.167234089020516,
+        "direction": "down",
         "series": [
-          124186457,
           42028679,
           8057789,
           0,
@@ -266,19 +265,19 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
       {
         "model": "gpt-6.1-terra",
-        "recentTokens": 325951676,
-        "priorTokens": 4035273,
-        "recentShare": 0.20170296039629984,
-        "priorShare": 0.0025802537829607486,
-        "deltaPercentagePoints": 19.91227066133391,
+        "recentTokens": 215881359,
+        "priorTokens": 114105590,
+        "recentShare": 0.256323486914427,
+        "priorShare": 0.04898496741354838,
+        "deltaPercentagePoints": 20.733851950087864,
         "direction": "up",
         "series": [
-          0,
           0,
           0,
           0,
@@ -307,19 +306,19 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
       {
         "model": "gpt-6.2-sol",
-        "recentTokens": 291494279,
-        "priorTokens": 96377854,
-        "recentShare": 0.1803802935895472,
-        "priorShare": 0.06162639364849385,
-        "deltaPercentagePoints": 11.875389994105337,
+        "recentTokens": 203365835,
+        "priorTokens": 184506298,
+        "recentShare": 0.24146336760120182,
+        "priorShare": 0.07920764438555944,
+        "deltaPercentagePoints": 16.22557232156424,
         "direction": "up",
         "series": [
-          0,
           0,
           0,
           0,
@@ -348,19 +347,60 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
       {
+        "model": "deepseek-v4.1-flash:1017",
+        "recentTokens": 66624074,
+        "priorTokens": 64585728,
+        "recentShare": 0.07910509290487104,
+        "priorShare": 0.027726334717346444,
+        "deltaPercentagePoints": 5.13787581875246,
+        "direction": "up",
+        "series": [
+          6520386,
+          5961211,
+          14074531,
+          9694949,
+          9437560,
+          7767938,
+          9770471,
+          6171745,
+          7488165,
+          6628195,
+          6917217,
+          5289533,
+          6443262,
+          13104869,
+          7538617,
+          10749969,
+          7027581,
+          12638302,
+          8070792,
+          6923461,
+          8248067,
+          11647780,
+          10029745,
+          7611066,
+          12462660,
+          15554442,
+          7225548,
+          13179409,
+          10234847,
+          356102
+        ]
+      },
+      {
         "model": "claude-fable-5-2",
-        "recentTokens": 137017155,
-        "priorTokens": 376031871,
-        "recentShare": 0.08478792355888569,
-        "priorShare": 0.24044411807120813,
-        "deltaPercentagePoints": -15.565619451232243,
+        "recentTokens": 47461401,
+        "priorTokens": 465587625,
+        "recentShare": 0.05635258113306519,
+        "priorShare": 0.19987447274735956,
+        "deltaPercentagePoints": -14.352189161429438,
         "direction": "down",
         "series": [
-          0,
           0,
           0,
           0,
@@ -389,56 +429,16 @@
           0,
           0,
           0,
-          0
-        ]
-      },
-      {
-        "model": "qwen3.8-max",
-        "recentTokens": 84427388,
-        "priorTokens": 232947843,
-        "recentShare": 0.0522447201594602,
-        "priorShare": 0.1489526366947903,
-        "deltaPercentagePoints": -9.67079165353301,
-        "direction": "down",
-        "series": [
-          10446549,
-          3851660,
-          0,
-          0,
-          42880859,
-          22836538,
-          36324406,
-          18651417,
-          10346481,
-          7472632,
-          1587232,
-          0,
-          0,
-          4125988,
-          2376787,
-          0,
-          0,
-          0,
-          0,
-          81631989,
-          0,
-          0,
-          151315854,
-          51679937,
-          32747451,
-          0,
-          0,
-          0,
           0,
           0
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-03T04:47:13.168Z",
+  "updatedAt": "2026-12-04T04:50:13.172Z",
   "sourceFreshness": {
-    "dataThrough": "2026-12-03",
-    "sourceUpdatedAt": "2026-12-03T04:47:13.168Z",
-    "generatedAt": "2026-12-03T07:39:08.958Z"
+    "dataThrough": "2026-12-04",
+    "sourceUpdatedAt": "2026-12-04T04:50:13.172Z",
+    "generatedAt": "2026-12-04T08:00:32.712Z"
   }
 }
