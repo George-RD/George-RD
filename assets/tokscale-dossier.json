@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-05T07:57:46.572Z",
+  "generatedAt": "2026-12-05T20:37:50.896Z",
   "username": "George-RD",
   "allTime": {
     "rank": 195,
-    "totalTokens": 191245353392,
-    "totalCost": 74240.8287,
+    "totalTokens": 191245972949,
+    "totalCost": 74240.8452,
     "activeDays": 270,
-    "submissions": 277,
-    "sessions": 84586
+    "submissions": 278,
+    "sessions": 84588
   },
   "month": {
-    "totalTokens": 11032451315,
-    "totalCost": 3026.2178000000004,
+    "totalTokens": 11033070872,
+    "totalCost": 3026.2343,
     "activeDays": 30,
     "contributions": 30
   },
@@ -90,6 +90,7 @@
     "claude-fable-5-1",
     "grok-4.7",
     "gpt-6-sol",
+    "gpt-6-sol-900k",
     "gpt-6-astra-900k",
     "qwen3.8-27b",
     "dots-studio/dots-3-note-preview:free",
@@ -145,7 +146,6 @@
     "deepseek/deepseek-v4-flash:free",
     "gemini-3.6-flash-high",
     "gpt-6-luna-900k",
-    "gpt-6-sol-900k",
     "glm-4.6",
     "glm-4.7",
     "kimi-k3",
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-05T07:57:47.107Z",
+    "generatedAt": "2026-12-05T20:37:51.643Z",
     "dataThrough": "2026-12-05",
-    "sourceUpdatedAt": "2026-12-05T04:53:13.244Z",
+    "sourceUpdatedAt": "2026-12-05T12:54:12.724Z",
     "dates": [
       "2026-11-06",
       "2026-11-07",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-11-29",
       "end": "2026-12-05",
-      "totalTokens": 76755887
+      "totalTokens": 77375444
     },
     "previousWindow": {
       "start": "2026-11-22",
@@ -230,7 +230,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 76755887,
+        "recentTokens": 77375444,
         "priorTokens": 65169213,
         "recentShare": 1,
         "priorShare": 0.02308887264282292,
@@ -266,15 +266,15 @@
           13179409,
           10234847,
           3170705,
-          14928276
+          15547833
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-05T04:53:13.244Z",
+  "updatedAt": "2026-12-05T12:54:12.724Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-05",
-    "sourceUpdatedAt": "2026-12-05T04:53:13.244Z",
-    "generatedAt": "2026-12-05T07:57:47.107Z"
+    "sourceUpdatedAt": "2026-12-05T12:54:12.724Z",
+    "generatedAt": "2026-12-05T20:37:51.643Z"
   }
 }
