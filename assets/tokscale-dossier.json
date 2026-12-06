@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-06T07:44:04.656Z",
+  "generatedAt": "2026-12-06T20:38:53.220Z",
   "username": "George-RD",
   "allTime": {
     "rank": 196,
-    "totalTokens": 191260489822,
-    "totalCost": 74241.0209,
+    "totalTokens": 191260527353,
+    "totalCost": 74241.0229,
     "activeDays": 271,
-    "submissions": 280,
-    "sessions": 84594
+    "submissions": 281,
+    "sessions": 84595
   },
   "month": {
-    "totalTokens": 11032245799,
-    "totalCost": 3021.894200000001,
+    "totalTokens": 11032283330,
+    "totalCost": 3021.896200000001,
     "activeDays": 30,
     "contributions": 30
   },
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-06T07:44:05.142Z",
+    "generatedAt": "2026-12-06T20:38:53.777Z",
     "dataThrough": "2026-12-06",
-    "sourceUpdatedAt": "2026-12-06T04:56:12.714Z",
+    "sourceUpdatedAt": "2026-12-06T12:57:14.235Z",
     "dates": [
       "2026-11-07",
       "2026-11-08",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-11-30",
       "end": "2026-12-06",
-      "totalTokens": 79429657
+      "totalTokens": 79467188
     },
     "previousWindow": {
       "start": "2026-11-23",
@@ -230,7 +230,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 79429657,
+        "recentTokens": 79467188,
         "priorTokens": 64993571,
         "recentShare": 1,
         "priorShare": 0.023028077244506957,
@@ -266,15 +266,15 @@
           10234847,
           3170705,
           15603268,
-          14461438
+          14498969
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-06T04:56:12.714Z",
+  "updatedAt": "2026-12-06T12:57:14.235Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-06",
-    "sourceUpdatedAt": "2026-12-06T04:56:12.714Z",
-    "generatedAt": "2026-12-06T07:44:05.142Z"
+    "sourceUpdatedAt": "2026-12-06T12:57:14.235Z",
+    "generatedAt": "2026-12-06T20:38:53.777Z"
   }
 }
