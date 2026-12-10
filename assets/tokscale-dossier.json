@@ -1,21 +1,21 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-09T11:36:34.387Z",
+  "generatedAt": "2026-12-10T03:14:58.618Z",
   "username": "George-RD",
   "allTime": {
     "rank": 205,
-    "totalTokens": 191309602536,
-    "totalCost": 74241.7699,
+    "totalTokens": 191310346211,
+    "totalCost": 74241.8024,
     "activeDays": 274,
-    "submissions": 289,
-    "sessions": 84637
+    "submissions": 291,
+    "sessions": 84645
   },
   "month": {
-    "totalTokens": 8593525719,
-    "totalCost": 2542.5798,
-    "activeDays": 30,
-    "contributions": 30
+    "totalTokens": 8249047343,
+    "totalCost": 2461.0177000000003,
+    "activeDays": 29,
+    "contributions": 29
   },
   "clients": [
     "codex",
@@ -42,8 +42,8 @@
     "kimi-k2.5",
     "kimi-for-coding",
     "k2p6",
-    "deepseek-v4.1-flash:1017",
     "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash:1017",
     "claude-opus-4-6",
     "claude-haiku-4-5",
     "glm-5.3",
@@ -155,8 +155,8 @@
   "topModels": [
     {
       "model": "claude-opus-5-5",
-      "tokens": 3764849513,
-      "cost": 1039.4086964
+      "tokens": 3764529523,
+      "cost": 1039.0503644
     },
     {
       "model": "gpt-6-astra",
@@ -165,13 +165,13 @@
     },
     {
       "model": "claude-fable-5-2",
-      "tokens": 1327853330,
-      "cost": 578.1680942
+      "tokens": 1154967071,
+      "cost": 513.40222
     },
     {
       "model": "gpt-6.1-sol",
-      "tokens": 667086531,
-      "cost": 138.7810477999999
+      "tokens": 594816047,
+      "cost": 124.8360571999999
     },
     {
       "model": "gpt-6.2-sol",
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-09T11:36:34.739Z",
+    "generatedAt": "2026-12-10T03:14:59.234Z",
     "dataThrough": "2026-12-09",
-    "sourceUpdatedAt": "2026-12-09T05:05:12.385Z",
+    "sourceUpdatedAt": "2026-12-09T21:07:12.618Z",
     "dates": [
       "2026-11-10",
       "2026-11-11",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-03",
       "end": "2026-12-09",
-      "totalTokens": 92582972
+      "totalTokens": 93326647
     },
     "previousWindow": {
       "start": "2026-11-26",
@@ -230,14 +230,14 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 92582972,
+        "recentTokens": 93326647,
         "priorTokens": 77710650,
         "recentShare": 1,
         "priorShare": 0.035327792428877076,
         "deltaPercentagePoints": 96.46722075711229,
         "direction": "up",
         "series": [
-          7767938,
+          0,
           9770471,
           6171745,
           7488165,
@@ -266,15 +266,15 @@
           23818904,
           23407085,
           7156457,
-          9191706
+          9935381
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-09T05:05:12.385Z",
+  "updatedAt": "2026-12-09T21:07:12.618Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-09",
-    "sourceUpdatedAt": "2026-12-09T05:05:12.385Z",
-    "generatedAt": "2026-12-09T11:36:34.739Z"
+    "sourceUpdatedAt": "2026-12-09T21:07:12.618Z",
+    "generatedAt": "2026-12-10T03:14:59.234Z"
   }
 }
