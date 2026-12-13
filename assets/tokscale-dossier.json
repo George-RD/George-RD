@@ -1,29 +1,29 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-12T09:43:01.692Z",
+  "generatedAt": "2026-12-13T04:35:52.334Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 208,
-    "totalTokens": 191352668296,
-    "totalCost": 74242.4588,
+    "rank": 209,
+    "totalTokens": 191354534728,
+    "totalCost": 74242.5012,
     "activeDays": 277,
-    "submissions": 298,
-    "sessions": 84688
+    "submissions": 300,
+    "sessions": 84690
   },
   "month": {
-    "totalTokens": 6381815636,
-    "totalCost": 1462.1255999999998,
-    "activeDays": 30,
-    "contributions": 30
+    "totalTokens": 5467850966,
+    "totalCost": 1250.9617,
+    "activeDays": 29,
+    "contributions": 29
   },
   "clients": [
     "codex",
     "lmstudio",
+    "hermes",
     "omp",
     "kimi",
     "opencode",
-    "hermes",
     "claude",
     "hindsight",
     "kiro",
@@ -39,16 +39,21 @@
     "qwen3-4b-2507",
     "gpt-5.4",
     "gpt-5.4-mini",
+    "gpt-6-sol",
+    "gpt-5.6-sol",
+    "gpt-6-luna-900k",
+    "deepseek-v4.1-flash",
+    "deepseek-v4-flash:0731",
+    "gpt-6-astra-900k",
+    "gpt-6-astra",
+    "deepseek-v4.1-flash:1017",
     "kimi-k2.5",
     "kimi-for-coding",
     "k2p6",
-    "deepseek-v4.1-flash",
-    "deepseek-v4.1-flash:1017",
     "claude-opus-4-6",
     "claude-haiku-4-5",
     "glm-5.3",
     "gpt-6-luna",
-    "gpt-5.6-sol",
     "gpt-6.1-sol",
     "qwen3.8-max",
     "claude-opus-5-5",
@@ -66,7 +71,6 @@
     "gemini-3-pro-preview",
     "gemini-3-flash-preview",
     "qwen/qwen3-4b-2507",
-    "gpt-6-astra-900k",
     "gpt-5.3-codex",
     "gemini-2.5-flash",
     "gpt-5.2-codex",
@@ -81,15 +85,12 @@
     "claude-opus-5",
     "gemini-3.6-flash",
     "grok-4.5",
-    "deepseek-v4-flash:0731",
     "grok-4.6",
     "gemini-3.7-flash",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "gpt-6-astra",
     "tools/summaries",
     "claude-fable-5-1",
     "grok-4.7",
-    "gpt-6-sol",
     "qwen3.8-27b",
     "dots-studio/dots-3-note-preview:free",
     "glm-5.2:free",
@@ -143,7 +144,6 @@
     "anthropic/claude-fable-5",
     "deepseek/deepseek-v4-flash:free",
     "gemini-3.6-flash-high",
-    "gpt-6-luna-900k",
     "deepseek-v4-flash-0731",
     "gpt-6-sol-900k",
     "glm-4.6",
@@ -155,13 +155,13 @@
   "topModels": [
     {
       "model": "claude-opus-5-5",
-      "tokens": 3398026298,
-      "cost": 931.7127152000002
+      "tokens": 2809093282,
+      "cost": 781.0415378
     },
     {
       "model": "claude-fable-5-2",
-      "tokens": 692411667,
-      "cost": 321.9867904
+      "tokens": 617470883,
+      "cost": 275.7865224000001
     },
     {
       "model": "gpt-6.2-sol",
@@ -170,8 +170,8 @@
     },
     {
       "model": "gpt-6.1-sol",
-      "tokens": 284631947,
-      "cost": 52.63445699999996
+      "tokens": 247893326,
+      "cost": 47.08825979999997
     },
     {
       "model": "gpt-6.1-terra",
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-12T09:43:02.226Z",
+    "generatedAt": "2026-12-13T04:35:52.816Z",
     "dataThrough": "2026-12-12",
-    "sourceUpdatedAt": "2026-12-12T05:14:13.287Z",
+    "sourceUpdatedAt": "2026-12-12T21:16:12.512Z",
     "dates": [
       "2026-11-13",
       "2026-11-14",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-06",
       "end": "2026-12-12",
-      "totalTokens": 106639912
+      "totalTokens": 108506344
     },
     "previousWindow": {
       "start": "2026-11-29",
@@ -230,14 +230,14 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 106639912,
+        "recentTokens": 108506344,
         "priorTokens": 77430879,
         "recentShare": 1,
         "priorShare": 1,
         "deltaPercentagePoints": 0,
         "direction": "flat",
         "series": [
-          7488165,
+          0,
           6628195,
           6917217,
           5289533,
@@ -266,15 +266,15 @@
           9935381,
           9455869,
           12959480,
-          10349780
+          12216212
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-12T05:14:13.287Z",
+  "updatedAt": "2026-12-12T21:16:12.512Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-12",
-    "sourceUpdatedAt": "2026-12-12T05:14:13.287Z",
-    "generatedAt": "2026-12-12T09:43:02.226Z"
+    "sourceUpdatedAt": "2026-12-12T21:16:12.512Z",
+    "generatedAt": "2026-12-13T04:35:52.816Z"
   }
 }
