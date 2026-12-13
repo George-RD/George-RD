@@ -1,21 +1,21 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-13T04:35:52.334Z",
+  "generatedAt": "2026-12-13T21:50:47.149Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 209,
-    "totalTokens": 191354534728,
-    "totalCost": 74242.5012,
-    "activeDays": 277,
-    "submissions": 300,
-    "sessions": 84690
+    "rank": 210,
+    "totalTokens": 191363422173,
+    "totalCost": 74242.5966,
+    "activeDays": 278,
+    "submissions": 303,
+    "sessions": 84695
   },
   "month": {
-    "totalTokens": 5467850966,
-    "totalCost": 1250.9617,
-    "activeDays": 29,
-    "contributions": 29
+    "totalTokens": 5476738411,
+    "totalCost": 1251.0571,
+    "activeDays": 30,
+    "contributions": 30
   },
   "clients": [
     "codex",
@@ -39,21 +39,16 @@
     "qwen3-4b-2507",
     "gpt-5.4",
     "gpt-5.4-mini",
-    "gpt-6-sol",
-    "gpt-5.6-sol",
-    "gpt-6-luna-900k",
-    "deepseek-v4.1-flash",
-    "deepseek-v4-flash:0731",
-    "gpt-6-astra-900k",
-    "gpt-6-astra",
     "deepseek-v4.1-flash:1017",
     "kimi-k2.5",
     "kimi-for-coding",
     "k2p6",
+    "deepseek-v4.1-flash",
     "claude-opus-4-6",
     "claude-haiku-4-5",
     "glm-5.3",
     "gpt-6-luna",
+    "gpt-5.6-sol",
     "gpt-6.1-sol",
     "qwen3.8-max",
     "claude-opus-5-5",
@@ -71,6 +66,7 @@
     "gemini-3-pro-preview",
     "gemini-3-flash-preview",
     "qwen/qwen3-4b-2507",
+    "gpt-6-astra-900k",
     "gpt-5.3-codex",
     "gemini-2.5-flash",
     "gpt-5.2-codex",
@@ -85,12 +81,15 @@
     "claude-opus-5",
     "gemini-3.6-flash",
     "grok-4.5",
+    "deepseek-v4-flash:0731",
     "grok-4.6",
     "gemini-3.7-flash",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "gpt-6-astra",
     "tools/summaries",
     "claude-fable-5-1",
     "grok-4.7",
+    "gpt-6-sol",
     "qwen3.8-27b",
     "dots-studio/dots-3-note-preview:free",
     "glm-5.2:free",
@@ -150,6 +149,7 @@
     "glm-4.7",
     "kimi-k3",
     "deepseek-v4-pro:0813",
+    "gpt-6-luna-900k",
     "gpt-5.6-sol-900k"
   ],
   "topModels": [
@@ -180,11 +180,10 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-13T04:35:52.816Z",
-    "dataThrough": "2026-12-12",
-    "sourceUpdatedAt": "2026-12-12T21:16:12.512Z",
+    "generatedAt": "2026-12-13T21:50:47.834Z",
+    "dataThrough": "2026-12-13",
+    "sourceUpdatedAt": "2026-12-13T21:19:12.778Z",
     "dates": [
-      "2026-11-13",
       "2026-11-14",
       "2026-11-15",
       "2026-11-16",
@@ -213,31 +212,31 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "latestWindow": {
-      "start": "2026-12-06",
-      "end": "2026-12-12",
-      "totalTokens": 108506344
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "totalTokens": 84017929
     },
     "previousWindow": {
-      "start": "2026-11-29",
-      "end": "2026-12-05",
-      "totalTokens": 77430879
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "totalTokens": 98344079
     },
     "leadingModel": "deepseek-v4.1-flash:1017",
     "fastestRiser": null,
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 108506344,
-        "priorTokens": 77430879,
+        "recentTokens": 84017929,
+        "priorTokens": 98344079,
         "recentShare": 1,
         "priorShare": 1,
         "deltaPercentagePoints": 0,
         "direction": "flat",
         "series": [
-          0,
           6628195,
           6917217,
           5289533,
@@ -266,15 +265,16 @@
           9935381,
           9455869,
           12959480,
-          12216212
+          12216212,
+          8887445
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-12T21:16:12.512Z",
+  "updatedAt": "2026-12-13T21:19:12.778Z",
   "sourceFreshness": {
-    "dataThrough": "2026-12-12",
-    "sourceUpdatedAt": "2026-12-12T21:16:12.512Z",
-    "generatedAt": "2026-12-13T04:35:52.816Z"
+    "dataThrough": "2026-12-13",
+    "sourceUpdatedAt": "2026-12-13T21:19:12.778Z",
+    "generatedAt": "2026-12-13T21:50:47.834Z"
   }
 }
