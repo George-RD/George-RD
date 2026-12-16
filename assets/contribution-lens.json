@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:02:55.622Z",
+  "generatedAt": "2026-12-16T08:40:15.340Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -8,19 +8,19 @@
   "range": {
     "overviewStart": "2025-12-14",
     "overviewEnd": "2026-12-19",
-    "focusStart": "2026-12-02",
-    "focusEnd": "2026-12-15"
+    "focusStart": "2026-12-03",
+    "focusEnd": "2026-12-16"
   },
-  "totalContributions": 21748,
+  "totalContributions": 21769,
   "metrics": {
     "activeDays": 14,
-    "focusShare": 1,
+    "focusShare": 0.7692307692307693,
     "topRepos": [
       "OCTOFA",
       "DESIGN"
     ],
     "focusDays": 14,
-    "streak": 23
+    "streak": 24
   },
   "focus": [
     {
@@ -337,29 +337,38 @@
     },
     {
       "date": "2026-12-15",
-      "contributions": 70,
+      "contributions": 84,
       "repository": null,
       "event": null,
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
         "gemini": 0,
-        "other": 255229
+        "other": 461935
       },
       "repositories": []
     },
     {
       "date": "2026-12-16",
-      "contributions": 0,
-      "repository": null,
-      "event": null,
+      "contributions": 7,
+      "repository": "firth",
+      "event": "merge",
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
         "gemini": 0,
-        "other": 0
+        "other": 53702
       },
-      "repositories": []
+      "repositories": [
+        {
+          "name": "firth",
+          "score": 3,
+          "commits": 1,
+          "merges": 1,
+          "reviews": 0,
+          "share": 1
+        }
+      ]
     },
     {
       "date": "2026-12-17",
