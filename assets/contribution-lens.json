@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:40:15.340Z",
+  "generatedAt": "2026-12-16T21:10:39.428Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -11,13 +11,13 @@
     "focusStart": "2026-12-03",
     "focusEnd": "2026-12-16"
   },
-  "totalContributions": 21769,
+  "totalContributions": 21783,
   "metrics": {
     "activeDays": 14,
-    "focusShare": 0.7692307692307693,
+    "focusShare": 0.88,
     "topRepos": [
-      "OCTOFA",
-      "DESIGN"
+      "FIRTH",
+      "OCTOFA"
     ],
     "focusDays": 14,
     "streak": 24
@@ -350,21 +350,21 @@
     },
     {
       "date": "2026-12-16",
-      "contributions": 7,
+      "contributions": 21,
       "repository": "firth",
       "event": "merge",
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
         "gemini": 0,
-        "other": 53702
+        "other": 139497
       },
       "repositories": [
         {
           "name": "firth",
-          "score": 3,
-          "commits": 1,
-          "merges": 1,
+          "score": 15,
+          "commits": 5,
+          "merges": 5,
           "reviews": 0,
           "share": 1
         }

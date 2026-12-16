@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-16T08:40:09.088Z",
+  "generatedAt": "2026-12-16T21:10:31.949Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 218,
-    "totalTokens": 191374849429,
-    "totalCost": 74242.7305,
+    "rank": 219,
+    "totalTokens": 191374935224,
+    "totalCost": 74242.7354,
     "activeDays": 281,
-    "submissions": 310,
-    "sessions": 84710
+    "submissions": 311,
+    "sessions": 84712
   },
   "month": {
-    "totalTokens": 4163932470,
-    "totalCost": 954.5727999999999,
+    "totalTokens": 4164018265,
+    "totalCost": 954.5776999999999,
     "activeDays": 30,
     "contributions": 30
   },
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-16T08:40:09.697Z",
+    "generatedAt": "2026-12-16T21:10:32.420Z",
     "dataThrough": "2026-12-16",
-    "sourceUpdatedAt": "2026-12-16T05:26:17.281Z",
+    "sourceUpdatedAt": "2026-12-16T13:27:13.351Z",
     "dates": [
       "2026-11-17",
       "2026-11-18",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-10",
       "end": "2026-12-16",
-      "totalTokens": 54946262
+      "totalTokens": 55032057
     },
     "previousWindow": {
       "start": "2026-12-03",
@@ -230,7 +230,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 54946262,
+        "recentTokens": 55032057,
         "priorTokens": 102883603,
         "recentShare": 1,
         "priorShare": 1,
@@ -266,15 +266,15 @@
           8887445,
           10911619,
           461935,
-          53702
+          139497
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-16T05:26:17.281Z",
+  "updatedAt": "2026-12-16T13:27:13.351Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-16",
-    "sourceUpdatedAt": "2026-12-16T05:26:17.281Z",
-    "generatedAt": "2026-12-16T08:40:09.697Z"
+    "sourceUpdatedAt": "2026-12-16T13:27:13.351Z",
+    "generatedAt": "2026-12-16T21:10:32.420Z"
   }
 }
