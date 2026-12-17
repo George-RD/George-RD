@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:19:48.164Z",
+  "generatedAt": "2026-12-17T22:12:20.598Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -379,7 +379,7 @@
         "claude": 0,
         "gpt": 0,
         "gemini": 0,
-        "other": 100647
+        "other": 254230
       },
       "repositories": [
         {
