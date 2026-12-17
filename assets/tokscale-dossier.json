@@ -1,7 +1,7 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-17T06:01:11.079Z",
+  "generatedAt": "2026-12-17T13:19:40.775Z",
   "username": "George-RD",
   "allTime": {
     "rank": 220,
@@ -180,7 +180,7 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-17T06:01:11.492Z",
+    "generatedAt": "2026-12-17T13:19:41.414Z",
     "dataThrough": "2026-12-17",
     "sourceUpdatedAt": "2026-12-17T05:29:14.143Z",
     "dates": [
@@ -275,6 +275,6 @@
   "sourceFreshness": {
     "dataThrough": "2026-12-17",
     "sourceUpdatedAt": "2026-12-17T05:29:14.143Z",
-    "generatedAt": "2026-12-17T06:01:11.492Z"
+    "generatedAt": "2026-12-17T13:19:41.414Z"
   }
 }
