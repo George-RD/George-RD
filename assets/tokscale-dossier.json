@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-18T12:56:24.373Z",
+  "generatedAt": "2026-12-18T22:07:39.799Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 223,
-    "totalTokens": 191375306546,
-    "totalCost": 74242.7607,
+    "rank": 225,
+    "totalTokens": 191375343542,
+    "totalCost": 74242.7628,
     "activeDays": 283,
-    "submissions": 316,
-    "sessions": 84725
+    "submissions": 318,
+    "sessions": 84726
   },
   "month": {
-    "totalTokens": 3337607069,
-    "totalCost": 752.8139999999999,
+    "totalTokens": 3337644065,
+    "totalCost": 752.8160999999999,
     "activeDays": 30,
     "contributions": 30
   },
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-18T12:56:24.852Z",
+    "generatedAt": "2026-12-18T22:07:40.437Z",
     "dataThrough": "2026-12-18",
-    "sourceUpdatedAt": "2026-12-18T05:32:13.876Z",
+    "sourceUpdatedAt": "2026-12-18T21:34:13.468Z",
     "dates": [
       "2026-11-19",
       "2026-11-20",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-12",
       "end": "2026-12-18",
-      "totalTokens": 32988030
+      "totalTokens": 33025026
     },
     "previousWindow": {
       "start": "2026-12-05",
@@ -230,7 +230,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 32988030,
+        "recentTokens": 33025026,
         "priorTokens": 111893400,
         "recentShare": 1,
         "priorShare": 1,
@@ -266,15 +266,15 @@
           461935,
           187820,
           254230,
-          68769
+          105765
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-18T05:32:13.876Z",
+  "updatedAt": "2026-12-18T21:34:13.468Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-18",
-    "sourceUpdatedAt": "2026-12-18T05:32:13.876Z",
-    "generatedAt": "2026-12-18T12:56:24.852Z"
+    "sourceUpdatedAt": "2026-12-18T21:34:13.468Z",
+    "generatedAt": "2026-12-18T22:07:40.437Z"
   }
 }
