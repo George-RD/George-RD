@@ -1,10 +1,10 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-18T22:07:39.799Z",
+  "generatedAt": "2026-12-19T05:23:24.931Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 225,
+    "rank": 226,
     "totalTokens": 191375343542,
     "totalCost": 74242.7628,
     "activeDays": 283,
@@ -12,10 +12,10 @@
     "sessions": 84726
   },
   "month": {
-    "totalTokens": 3337644065,
-    "totalCost": 752.8160999999999,
-    "activeDays": 30,
-    "contributions": 30
+    "totalTokens": 3330105448,
+    "totalCost": 752.6865999999999,
+    "activeDays": 29,
+    "contributions": 29
   },
   "clients": [
     "codex",
@@ -180,7 +180,7 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-18T22:07:40.437Z",
+    "generatedAt": "2026-12-19T05:23:25.375Z",
     "dataThrough": "2026-12-18",
     "sourceUpdatedAt": "2026-12-18T21:34:13.468Z",
     "dates": [
@@ -237,7 +237,7 @@
         "deltaPercentagePoints": 0,
         "direction": "flat",
         "series": [
-          7538617,
+          0,
           10749969,
           7027581,
           12638302,
@@ -275,6 +275,6 @@
   "sourceFreshness": {
     "dataThrough": "2026-12-18",
     "sourceUpdatedAt": "2026-12-18T21:34:13.468Z",
-    "generatedAt": "2026-12-18T22:07:40.437Z"
+    "generatedAt": "2026-12-19T05:23:25.375Z"
   }
 }
