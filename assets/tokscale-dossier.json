@@ -1,21 +1,21 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-19T05:23:24.931Z",
+  "generatedAt": "2026-12-19T12:24:30.789Z",
   "username": "George-RD",
   "allTime": {
     "rank": 226,
-    "totalTokens": 191375343542,
-    "totalCost": 74242.7628,
-    "activeDays": 283,
-    "submissions": 318,
-    "sessions": 84726
+    "totalTokens": 191375430657,
+    "totalCost": 74242.7714,
+    "activeDays": 284,
+    "submissions": 319,
+    "sessions": 84730
   },
   "month": {
-    "totalTokens": 3330105448,
-    "totalCost": 752.6865999999999,
-    "activeDays": 29,
-    "contributions": 29
+    "totalTokens": 3330192563,
+    "totalCost": 752.6951999999998,
+    "activeDays": 30,
+    "contributions": 30
   },
   "clients": [
     "codex",
@@ -180,11 +180,10 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-19T05:23:25.375Z",
-    "dataThrough": "2026-12-18",
-    "sourceUpdatedAt": "2026-12-18T21:34:13.468Z",
+    "generatedAt": "2026-12-19T12:24:31.333Z",
+    "dataThrough": "2026-12-19",
+    "sourceUpdatedAt": "2026-12-19T05:35:13.680Z",
     "dates": [
-      "2026-11-19",
       "2026-11-20",
       "2026-11-21",
       "2026-11-22",
@@ -213,31 +212,31 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "latestWindow": {
-      "start": "2026-12-12",
-      "end": "2026-12-18",
-      "totalTokens": 33025026
+      "start": "2026-12-13",
+      "end": "2026-12-19",
+      "totalTokens": 20895929
     },
     "previousWindow": {
-      "start": "2026-12-05",
-      "end": "2026-12-11",
-      "totalTokens": 111893400
+      "start": "2026-12-06",
+      "end": "2026-12-12",
+      "totalTokens": 108506344
     },
     "leadingModel": "deepseek-v4.1-flash:1017",
     "fastestRiser": null,
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 33025026,
-        "priorTokens": 111893400,
+        "recentTokens": 20895929,
+        "priorTokens": 108506344,
         "recentShare": 1,
         "priorShare": 1,
         "deltaPercentagePoints": 0,
         "direction": "flat",
         "series": [
-          0,
           10749969,
           7027581,
           12638302,
@@ -266,15 +265,16 @@
           461935,
           187820,
           254230,
-          105765
+          155036,
+          37844
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-18T21:34:13.468Z",
+  "updatedAt": "2026-12-19T05:35:13.680Z",
   "sourceFreshness": {
-    "dataThrough": "2026-12-18",
-    "sourceUpdatedAt": "2026-12-18T21:34:13.468Z",
-    "generatedAt": "2026-12-19T05:23:25.375Z"
+    "dataThrough": "2026-12-19",
+    "sourceUpdatedAt": "2026-12-19T05:35:13.680Z",
+    "generatedAt": "2026-12-19T12:24:31.333Z"
   }
 }
