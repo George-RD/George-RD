@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-19T12:24:30.789Z",
+  "generatedAt": "2026-12-19T21:26:30.458Z",
   "username": "George-RD",
   "allTime": {
     "rank": 226,
-    "totalTokens": 191375430657,
-    "totalCost": 74242.7714,
+    "totalTokens": 191375458884,
+    "totalCost": 74242.774,
     "activeDays": 284,
-    "submissions": 319,
-    "sessions": 84730
+    "submissions": 320,
+    "sessions": 84731
   },
   "month": {
-    "totalTokens": 3330192563,
-    "totalCost": 752.6951999999998,
+    "totalTokens": 3330220790,
+    "totalCost": 752.6977999999998,
     "activeDays": 30,
     "contributions": 30
   },
@@ -149,8 +149,8 @@
     "kimi-k3",
     "deepseek-v4-pro:0813",
     "gpt-6-luna-900k",
-    "deepseek-v4-flash-0731",
-    "gpt-5.6-sol-900k"
+    "gpt-5.6-sol-900k",
+    "deepseek-v4-flash-0731"
   ],
   "topModels": [
     {
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-19T12:24:31.333Z",
+    "generatedAt": "2026-12-19T21:26:31.084Z",
     "dataThrough": "2026-12-19",
-    "sourceUpdatedAt": "2026-12-19T05:35:13.680Z",
+    "sourceUpdatedAt": "2026-12-19T13:36:14.080Z",
     "dates": [
       "2026-11-20",
       "2026-11-21",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-13",
       "end": "2026-12-19",
-      "totalTokens": 20895929
+      "totalTokens": 20924156
     },
     "previousWindow": {
       "start": "2026-12-06",
@@ -230,7 +230,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 20895929,
+        "recentTokens": 20924156,
         "priorTokens": 108506344,
         "recentShare": 1,
         "priorShare": 1,
@@ -266,15 +266,15 @@
           187820,
           254230,
           155036,
-          37844
+          66071
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-19T05:35:13.680Z",
+  "updatedAt": "2026-12-19T13:36:14.080Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-19",
-    "sourceUpdatedAt": "2026-12-19T05:35:13.680Z",
-    "generatedAt": "2026-12-19T12:24:31.333Z"
+    "sourceUpdatedAt": "2026-12-19T13:36:14.080Z",
+    "generatedAt": "2026-12-19T21:26:31.084Z"
   }
 }

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
   <title id="title">George-RD Tokscale activity trace</title>
   <desc id="desc">191B all-time tokens, $74.2K estimated all-time cost, 30 active days in the current 30-day window.</desc>
-  <!-- Generated from https://tokscale.ai/api/users/George-RD at 2026-12-19T12:24:30.781Z -->
+  <!-- Generated from https://tokscale.ai/api/users/George-RD at 2026-12-19T21:26:30.453Z -->
   <style>
     :root {
       --paper: #f1ede4;
@@ -67,7 +67,7 @@
   <text class="metric-value" x="58" y="214">#226</text>
   <text class="metric-note" x="58" y="237">TOKENS SORT / George-RD</text>
   <text class="metric-label" x="314" y="180">SUBMISSIONS</text>
-  <text class="metric-value" x="314" y="214">319</text>
+  <text class="metric-value" x="314" y="214">320</text>
   <text class="metric-note" x="314" y="237">84.7K SESSIONS</text>
 
   <text class="model-label" x="58" y="249">TOKEN MIX</text>
@@ -112,7 +112,7 @@
     <rect class="bar i1" x="980.0" y="199" width="7.5" height="4" rx="2" style="--delay:572ms"><title>2026-12-16 · 188K tokens</title></rect>
     <rect class="bar i1" x="993.0" y="199" width="7.5" height="4" rx="2" style="--delay:594ms"><title>2026-12-17 · 254K tokens</title></rect>
     <rect class="bar i1" x="1006.0" y="199" width="7.5" height="4" rx="2" style="--delay:616ms"><title>2026-12-18 · 155K tokens</title></rect>
-    <rect class="bar i1" x="1019.0" y="199" width="7.5" height="4" rx="2" style="--delay:638ms"><title>2026-12-19 · 37.8K tokens</title></rect>
+    <rect class="bar i1" x="1019.0" y="199" width="7.5" height="4" rx="2" style="--delay:638ms"><title>2026-12-19 · 66.1K tokens</title></rect>
   </g>
   <path class="trace" pathLength="1" d="M646.0 194.0 L659.0 171.6 L672.0 194.0 L685.0 138.2 L698.0 194.0 L711.0 194.0 L724.0 143.1 L737.0 125.7 L750.0 125.0 L763.0 194.0 L776.0 194.0 L789.0 194.0 L802.0 194.0 L815.0 194.0 L828.0 194.0 L841.0 194.0 L854.0 194.0 L867.0 194.0 L880.0 194.0 L893.0 194.0 L906.0 194.0 L919.0 194.0 L932.0 194.0 L945.0 194.0 L958.0 194.0 L971.0 194.0 L984.0 194.0 L997.0 194.0 L1010.0 194.0 L1023.0 194.0" />
 
