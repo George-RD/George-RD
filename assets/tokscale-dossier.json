@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-20T12:30:31.547Z",
+  "generatedAt": "2026-12-20T21:43:53.084Z",
   "username": "George-RD",
   "allTime": {
     "rank": 227,
-    "totalTokens": 191375522664,
-    "totalCost": 74242.7786,
+    "totalTokens": 191375631268,
+    "totalCost": 74242.7835,
     "activeDays": 285,
-    "submissions": 322,
-    "sessions": 84733
+    "submissions": 324,
+    "sessions": 84735
   },
   "month": {
-    "totalTokens": 3319534601,
-    "totalCost": 752.5716,
+    "totalTokens": 3319643205,
+    "totalCost": 752.5765,
     "activeDays": 30,
     "contributions": 30
   },
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-20T12:30:32.379Z",
+    "generatedAt": "2026-12-20T21:43:53.610Z",
     "dataThrough": "2026-12-20",
-    "sourceUpdatedAt": "2026-12-20T05:38:13.589Z",
+    "sourceUpdatedAt": "2026-12-20T21:40:13.660Z",
     "dates": [
       "2026-11-21",
       "2026-11-22",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "totalTokens": 12100491
+      "totalTokens": 12209095
     },
     "previousWindow": {
       "start": "2026-12-07",
@@ -230,7 +230,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 12100491,
+        "recentTokens": 12209095,
         "priorTokens": 84017929,
         "recentShare": 1,
         "priorShare": 1,
@@ -266,15 +266,15 @@
           254230,
           155036,
           116657,
-          13194
+          121798
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-20T05:38:13.589Z",
+  "updatedAt": "2026-12-20T21:40:13.660Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-20",
-    "sourceUpdatedAt": "2026-12-20T05:38:13.589Z",
-    "generatedAt": "2026-12-20T12:30:32.379Z"
+    "sourceUpdatedAt": "2026-12-20T21:40:13.660Z",
+    "generatedAt": "2026-12-20T21:43:53.610Z"
   }
 }
