@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-22T14:14:43.449Z",
+  "generatedAt": "2026-12-22T23:14:33.453Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 232,
-    "totalTokens": 191375889408,
-    "totalCost": 74242.8007,
+    "rank": 233,
+    "totalTokens": 191375941469,
+    "totalCost": 74242.8033,
     "activeDays": 285,
-    "submissions": 329,
-    "sessions": 84742
+    "submissions": 330,
+    "sessions": 84743
   },
   "month": {
-    "totalTokens": 3017191280,
-    "totalCost": 664.4986,
+    "totalTokens": 3017243341,
+    "totalCost": 664.5012,
     "activeDays": 30,
     "contributions": 30
   },
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-22T14:14:43.987Z",
+    "generatedAt": "2026-12-22T23:14:33.856Z",
     "dataThrough": "2026-12-22",
-    "sourceUpdatedAt": "2026-12-22T13:45:20.111Z",
+    "sourceUpdatedAt": "2026-12-22T21:46:13.457Z",
     "dates": [
       "2026-11-23",
       "2026-11-24",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-16",
       "end": "2026-12-22",
-      "totalTokens": 1093681
+      "totalTokens": 1145742
     },
     "previousWindow": {
       "start": "2026-12-09",
@@ -230,7 +230,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 1093681,
+        "recentTokens": 1145742,
         "priorTokens": 64827941,
         "recentShare": 1,
         "priorShare": 1,
@@ -266,15 +266,15 @@
           116657,
           121798,
           130242,
-          127898
+          179959
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-22T13:45:20.111Z",
+  "updatedAt": "2026-12-22T21:46:13.457Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-22",
-    "sourceUpdatedAt": "2026-12-22T13:45:20.111Z",
-    "generatedAt": "2026-12-22T14:14:43.987Z"
+    "sourceUpdatedAt": "2026-12-22T21:46:13.457Z",
+    "generatedAt": "2026-12-22T23:14:33.856Z"
   }
 }

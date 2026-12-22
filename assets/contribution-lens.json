@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:14:49.632Z",
+  "generatedAt": "2026-12-22T23:14:40.267Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -11,7 +11,7 @@
     "focusStart": "2026-12-09",
     "focusEnd": "2026-12-22"
   },
-  "totalContributions": 21956,
+  "totalContributions": 21984,
   "metrics": {
     "activeDays": 14,
     "focusShare": 1,
@@ -363,21 +363,21 @@
     },
     {
       "date": "2026-12-22",
-      "contributions": 37,
+      "contributions": 66,
       "repository": "firth",
       "event": "merge",
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
         "gemini": 0,
-        "other": 127898
+        "other": 179959
       },
       "repositories": [
         {
           "name": "firth",
-          "score": 39,
-          "commits": 15,
-          "merges": 12,
+          "score": 65,
+          "commits": 23,
+          "merges": 21,
           "reviews": 0,
           "share": 1
         }
