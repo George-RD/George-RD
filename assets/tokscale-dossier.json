@@ -1,21 +1,21 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-22T00:44:51.343Z",
+  "generatedAt": "2026-12-22T14:14:43.449Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 230,
-    "totalTokens": 191375761510,
-    "totalCost": 74242.7921,
-    "activeDays": 284,
-    "submissions": 327,
-    "sessions": 84739
+    "rank": 232,
+    "totalTokens": 191375889408,
+    "totalCost": 74242.8007,
+    "activeDays": 285,
+    "submissions": 329,
+    "sessions": 84742
   },
   "month": {
-    "totalTokens": 3017063382,
-    "totalCost": 664.49,
-    "activeDays": 29,
-    "contributions": 29
+    "totalTokens": 3017191280,
+    "totalCost": 664.4986,
+    "activeDays": 30,
+    "contributions": 30
   },
   "clients": [
     "codex",
@@ -91,12 +91,6 @@
     "grok-4.7",
     "gpt-6-sol",
     "gpt-6-astra-900k",
-    "glm-4.6",
-    "glm-4.7",
-    "kimi-k3",
-    "glm-5.3-flash",
-    "deepseek-v4-pro:0813",
-    "gpt-6-luna-900k",
     "dots-studio/dots-3-note-preview:free",
     "glm-5.2:free",
     "gpt-5.3-codex-spark",
@@ -109,6 +103,7 @@
     "kmodel_latest",
     "qoder-custom-7f5caaa3-1e68-418b-97c8-2f0ed04fbca4/openai-codex/gpt-6-luna",
     "qoder-custom-be854627-5216-46db-b8fc-1ffce8efccd7/openai-codex/gpt-6.1-sol",
+    "glm-5.3-flash",
     "qwen3-14b",
     "claude-fable-5-2",
     "codex-auto-review",
@@ -149,6 +144,11 @@
     "deepseek/deepseek-v4-flash:free",
     "gemini-3.6-flash-high",
     "gpt-6-sol-900k",
+    "glm-4.6",
+    "glm-4.7",
+    "kimi-k3",
+    "deepseek-v4-pro:0813",
+    "gpt-6-luna-900k",
     "gpt-5.6-sol-900k",
     "deepseek-v4-flash-0731"
   ],
@@ -180,11 +180,10 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-22T00:44:51.684Z",
-    "dataThrough": "2026-12-21",
-    "sourceUpdatedAt": "2026-12-21T21:43:18.292Z",
+    "generatedAt": "2026-12-22T14:14:43.987Z",
+    "dataThrough": "2026-12-22",
+    "sourceUpdatedAt": "2026-12-22T13:45:20.111Z",
     "dates": [
-      "2026-11-22",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
@@ -213,31 +212,31 @@
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "latestWindow": {
-      "start": "2026-12-15",
-      "end": "2026-12-21",
-      "totalTokens": 1427718
+      "start": "2026-12-16",
+      "end": "2026-12-22",
+      "totalTokens": 1093681
     },
     "previousWindow": {
-      "start": "2026-12-08",
-      "end": "2026-12-14",
-      "totalTokens": 71522463
+      "start": "2026-12-09",
+      "end": "2026-12-15",
+      "totalTokens": 64827941
     },
     "leadingModel": "deepseek-v4.1-flash:1017",
     "fastestRiser": null,
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 1427718,
-        "priorTokens": 71522463,
+        "recentTokens": 1093681,
+        "priorTokens": 64827941,
         "recentShare": 1,
         "priorShare": 1,
         "deltaPercentagePoints": 0,
         "direction": "flat",
         "series": [
-          0,
           8070792,
           6923461,
           8248067,
@@ -266,15 +265,16 @@
           155036,
           116657,
           121798,
-          130242
+          130242,
+          127898
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-21T21:43:18.292Z",
+  "updatedAt": "2026-12-22T13:45:20.111Z",
   "sourceFreshness": {
-    "dataThrough": "2026-12-21",
-    "sourceUpdatedAt": "2026-12-21T21:43:18.292Z",
-    "generatedAt": "2026-12-22T00:44:51.684Z"
+    "dataThrough": "2026-12-22",
+    "sourceUpdatedAt": "2026-12-22T13:45:20.111Z",
+    "generatedAt": "2026-12-22T14:14:43.987Z"
   }
 }
