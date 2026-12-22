@@ -1,21 +1,21 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-21T15:39:23.443Z",
+  "generatedAt": "2026-12-22T00:44:51.343Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 229,
-    "totalTokens": 191375697970,
-    "totalCost": 74242.7886,
-    "activeDays": 285,
-    "submissions": 326,
-    "sessions": 84737
+    "rank": 230,
+    "totalTokens": 191375761510,
+    "totalCost": 74242.7921,
+    "activeDays": 284,
+    "submissions": 327,
+    "sessions": 84739
   },
   "month": {
-    "totalTokens": 3029638144,
-    "totalCost": 664.6533999999999,
-    "activeDays": 30,
-    "contributions": 30
+    "totalTokens": 3017063382,
+    "totalCost": 664.49,
+    "activeDays": 29,
+    "contributions": 29
   },
   "clients": [
     "codex",
@@ -90,12 +90,13 @@
     "claude-fable-5-1",
     "grok-4.7",
     "gpt-6-sol",
+    "gpt-6-astra-900k",
     "glm-4.6",
     "glm-4.7",
     "kimi-k3",
     "glm-5.3-flash",
     "deepseek-v4-pro:0813",
-    "gpt-6-astra-900k",
+    "gpt-6-luna-900k",
     "dots-studio/dots-3-note-preview:free",
     "glm-5.2:free",
     "gpt-5.3-codex-spark",
@@ -148,7 +149,6 @@
     "deepseek/deepseek-v4-flash:free",
     "gemini-3.6-flash-high",
     "gpt-6-sol-900k",
-    "gpt-6-luna-900k",
     "gpt-5.6-sol-900k",
     "deepseek-v4-flash-0731"
   ],
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-21T15:39:23.879Z",
+    "generatedAt": "2026-12-22T00:44:51.684Z",
     "dataThrough": "2026-12-21",
-    "sourceUpdatedAt": "2026-12-21T13:42:13.571Z",
+    "sourceUpdatedAt": "2026-12-21T21:43:18.292Z",
     "dates": [
       "2026-11-22",
       "2026-11-23",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-15",
       "end": "2026-12-21",
-      "totalTokens": 1364178
+      "totalTokens": 1427718
     },
     "previousWindow": {
       "start": "2026-12-08",
@@ -230,14 +230,14 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 1364178,
+        "recentTokens": 1427718,
         "priorTokens": 71522463,
         "recentShare": 1,
         "priorShare": 1,
         "deltaPercentagePoints": 0,
         "direction": "flat",
         "series": [
-          12638302,
+          0,
           8070792,
           6923461,
           8248067,
@@ -266,15 +266,15 @@
           155036,
           116657,
           121798,
-          66702
+          130242
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-21T13:42:13.571Z",
+  "updatedAt": "2026-12-21T21:43:18.292Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-21",
-    "sourceUpdatedAt": "2026-12-21T13:42:13.571Z",
-    "generatedAt": "2026-12-21T15:39:23.879Z"
+    "sourceUpdatedAt": "2026-12-21T21:43:18.292Z",
+    "generatedAt": "2026-12-22T00:44:51.684Z"
   }
 }
