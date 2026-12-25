@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:02:12.825Z",
+  "generatedAt": "2026-12-25T06:18:20.531Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -8,10 +8,10 @@
   "range": {
     "overviewStart": "2025-12-21",
     "overviewEnd": "2026-12-26",
-    "focusStart": "2026-12-11",
-    "focusEnd": "2026-12-24"
+    "focusStart": "2026-12-12",
+    "focusEnd": "2026-12-25"
   },
-  "totalContributions": 22336,
+  "totalContributions": 22368,
   "metrics": {
     "activeDays": 14,
     "focusShare": 1,
@@ -19,7 +19,7 @@
       "FIRTH"
     ],
     "focusDays": 14,
-    "streak": 25
+    "streak": 26
   },
   "focus": [
     {
@@ -138,8 +138,8 @@
     {
       "date": "2026-12-08",
       "contributions": 78,
-      "repository": "design-studio",
-      "event": "merge",
+      "repository": "octofari",
+      "event": null,
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
@@ -148,20 +148,20 @@
       },
       "repositories": [
         {
-          "name": "design-studio",
-          "score": 3,
-          "commits": 1,
-          "merges": 1,
-          "reviews": 0,
-          "share": 0.5
-        },
-        {
           "name": "octofari",
           "score": 3,
           "commits": 3,
           "merges": 0,
           "reviews": 0,
-          "share": 0.5
+          "share": 0.75
+        },
+        {
+          "name": "design-studio",
+          "score": 1,
+          "commits": 1,
+          "merges": 0,
+          "reviews": 0,
+          "share": 0.25
         }
       ]
     },
@@ -407,7 +407,7 @@
     },
     {
       "date": "2026-12-24",
-      "contributions": 93,
+      "contributions": 97,
       "repository": "firth",
       "event": "merge",
       "modelFamilies": {
@@ -419,9 +419,9 @@
       "repositories": [
         {
           "name": "firth",
-          "score": 98,
+          "score": 104,
           "commits": 38,
-          "merges": 30,
+          "merges": 33,
           "reviews": 0,
           "share": 1
         }
@@ -429,16 +429,25 @@
     },
     {
       "date": "2026-12-25",
-      "contributions": 0,
-      "repository": null,
-      "event": null,
+      "contributions": 28,
+      "repository": "firth",
+      "event": "merge",
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
         "gemini": 0,
-        "other": 0
+        "other": 27503
       },
-      "repositories": []
+      "repositories": [
+        {
+          "name": "firth",
+          "score": 30,
+          "commits": 14,
+          "merges": 8,
+          "reviews": 0,
+          "share": 1
+        }
+      ]
     },
     {
       "date": "2026-12-26",
