@@ -1,10 +1,10 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-26T06:05:28.830Z",
+  "generatedAt": "2026-12-26T13:20:26.317Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 244,
+    "rank": 249,
     "totalTokens": 191376380643,
     "totalCost": 74242.8388,
     "activeDays": 288,
@@ -180,7 +180,7 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-26T06:05:29.228Z",
+    "generatedAt": "2026-12-26T13:20:26.803Z",
     "dataThrough": "2026-12-26",
     "sourceUpdatedAt": "2026-12-26T05:56:13.415Z",
     "dates": [
@@ -275,6 +275,6 @@
   "sourceFreshness": {
     "dataThrough": "2026-12-26",
     "sourceUpdatedAt": "2026-12-26T05:56:13.415Z",
-    "generatedAt": "2026-12-26T06:05:29.228Z"
+    "generatedAt": "2026-12-26T13:20:26.803Z"
   }
 }
