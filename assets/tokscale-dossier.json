@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-26T13:20:26.317Z",
+  "generatedAt": "2026-12-26T21:58:23.373Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 249,
-    "totalTokens": 191376380643,
-    "totalCost": 74242.8388,
+    "rank": 251,
+    "totalTokens": 191376550771,
+    "totalCost": 74242.8519,
     "activeDays": 288,
-    "submissions": 340,
-    "sessions": 84759
+    "submissions": 342,
+    "sessions": 84764
   },
   "month": {
-    "totalTokens": 1767237081,
-    "totalCost": 372.45989999999995,
+    "totalTokens": 1767407209,
+    "totalCost": 372.47299999999996,
     "activeDays": 30,
     "contributions": 30
   },
@@ -48,7 +48,6 @@
     "kimi-k2.5",
     "kimi-for-coding",
     "k2p6",
-    "deepseek-v4.1-flash",
     "claude-opus-4-6",
     "claude-haiku-4-5",
     "glm-5.3",
@@ -58,6 +57,7 @@
     "claude-opus-5-5",
     "gemini-3.8-flash",
     "claude-sonnet-5-5",
+    "deepseek-v4.1-flash",
     "gpt-5.6-luna",
     "claude-haiku-5-5",
     "google/gemma-3n-e4b",
@@ -91,6 +91,7 @@
     "grok-4.7",
     "gpt-6-sol",
     "gpt-6-astra-900k",
+    "gpt-5.6-sol-900k",
     "dots-studio/dots-3-note-preview:free",
     "glm-5.2:free",
     "gpt-5.3-codex-spark",
@@ -143,7 +144,6 @@
     "anthropic/claude-fable-5",
     "deepseek/deepseek-v4-flash:free",
     "gemini-3.6-flash-high",
-    "gpt-5.6-sol-900k",
     "gpt-6-luna-900k",
     "gpt-6-sol-900k",
     "glm-4.6",
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-26T13:20:26.803Z",
+    "generatedAt": "2026-12-26T21:58:23.880Z",
     "dataThrough": "2026-12-26",
-    "sourceUpdatedAt": "2026-12-26T05:56:13.415Z",
+    "sourceUpdatedAt": "2026-12-26T21:58:12.948Z",
     "dates": [
       "2026-11-27",
       "2026-11-28",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-20",
       "end": "2026-12-26",
-      "totalTokens": 871173
+      "totalTokens": 1041301
     },
     "previousWindow": {
       "start": "2026-12-13",
@@ -230,7 +230,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 871173,
+        "recentTokens": 1041301,
         "priorTokens": 20974742,
         "recentShare": 1,
         "priorShare": 1,
@@ -266,15 +266,15 @@
           157009,
           179764,
           64616,
-          37785
+          207913
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-26T05:56:13.415Z",
+  "updatedAt": "2026-12-26T21:58:12.948Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-26",
-    "sourceUpdatedAt": "2026-12-26T05:56:13.415Z",
-    "generatedAt": "2026-12-26T13:20:26.803Z"
+    "sourceUpdatedAt": "2026-12-26T21:58:12.948Z",
+    "generatedAt": "2026-12-26T21:58:23.880Z"
   }
 }
