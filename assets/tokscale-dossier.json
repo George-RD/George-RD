@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-27T13:30:14.948Z",
+  "generatedAt": "2026-12-27T22:24:24.289Z",
   "username": "George-RD",
   "allTime": {
     "rank": 253,
-    "totalTokens": 191376593370,
-    "totalCost": 74242.8546,
+    "totalTokens": 191376728049,
+    "totalCost": 74242.8647,
     "activeDays": 289,
-    "submissions": 343,
-    "sessions": 84765
+    "submissions": 345,
+    "sessions": 84771
   },
   "month": {
-    "totalTokens": 991205166,
-    "totalCost": 160.34200000000007,
+    "totalTokens": 991339845,
+    "totalCost": 160.35210000000006,
     "activeDays": 30,
     "contributions": 30
   },
@@ -90,7 +90,9 @@
     "claude-fable-5-1",
     "grok-4.7",
     "gpt-6-sol",
+    "gpt-6-luna-900k",
     "gpt-6-astra-900k",
+    "gpt-6-sol-900k",
     "gpt-5.6-sol-900k",
     "dots-studio/dots-3-note-preview:free",
     "glm-5.2:free",
@@ -144,12 +146,10 @@
     "anthropic/claude-fable-5",
     "deepseek/deepseek-v4-flash:free",
     "gemini-3.6-flash-high",
-    "gpt-6-luna-900k",
     "glm-4.6",
     "glm-4.7",
     "kimi-k3",
     "deepseek-v4-pro:0813",
-    "gpt-6-sol-900k",
     "deepseek-v4-flash-0731"
   ],
   "topModels": [
@@ -180,9 +180,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-27T13:30:15.417Z",
+    "generatedAt": "2026-12-27T22:24:24.806Z",
     "dataThrough": "2026-12-27",
-    "sourceUpdatedAt": "2026-12-27T05:59:17.812Z",
+    "sourceUpdatedAt": "2026-12-27T22:01:13.456Z",
     "dates": [
       "2026-11-28",
       "2026-11-29",
@@ -218,7 +218,7 @@
     "latestWindow": {
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "totalTokens": 962102
+      "totalTokens": 1096781
     },
     "previousWindow": {
       "start": "2026-12-14",
@@ -230,7 +230,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 962102,
+        "recentTokens": 1096781,
         "priorTokens": 12209095,
         "recentShare": 1,
         "priorShare": 1,
@@ -266,15 +266,15 @@
           179764,
           64616,
           207913,
-          42599
+          177278
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-27T05:59:17.812Z",
+  "updatedAt": "2026-12-27T22:01:13.456Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-27",
-    "sourceUpdatedAt": "2026-12-27T05:59:17.812Z",
-    "generatedAt": "2026-12-27T13:30:15.417Z"
+    "sourceUpdatedAt": "2026-12-27T22:01:13.456Z",
+    "generatedAt": "2026-12-27T22:24:24.806Z"
   }
 }
