@@ -1,10 +1,10 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-26T21:58:23.373Z",
+  "generatedAt": "2026-12-27T05:55:38.141Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 251,
+    "rank": 252,
     "totalTokens": 191376550771,
     "totalCost": 74242.8519,
     "activeDays": 288,
@@ -12,10 +12,10 @@
     "sessions": 84764
   },
   "month": {
-    "totalTokens": 1767407209,
-    "totalCost": 372.47299999999996,
-    "activeDays": 30,
-    "contributions": 30
+    "totalTokens": 991162567,
+    "totalCost": 160.33930000000007,
+    "activeDays": 29,
+    "contributions": 29
   },
   "clients": [
     "codex",
@@ -155,32 +155,32 @@
   "topModels": [
     {
       "model": "claude-opus-5-5",
-      "tokens": 680355356,
-      "cost": 214.2990396000001
-    },
-    {
-      "model": "claude-fable-5-2",
-      "tokens": 137017155,
-      "cost": 63.31837860000003
+      "tokens": 272511811,
+      "cost": 76.72584000000003
     },
     {
       "model": "gpt-6.2-sol",
-      "tokens": 291494279,
-      "cost": 53.503992599999975
+      "tokens": 203365835,
+      "cost": 36.033937200000004
+    },
+    {
+      "model": "claude-fable-5-2",
+      "tokens": 47461401,
+      "cost": 24.475360400000028
     },
     {
       "model": "gpt-6.1-terra",
-      "tokens": 325951676,
-      "cost": 30.708109599999986
+      "tokens": 215881359,
+      "cost": 16.533123799999988
     },
     {
       "model": "claude-sonnet-5-5",
-      "tokens": 7481648,
-      "cost": 4.225939
+      "tokens": 3509459,
+      "cost": 3.2982450000000005
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-26T21:58:23.880Z",
+    "generatedAt": "2026-12-27T05:55:38.624Z",
     "dataThrough": "2026-12-26",
     "sourceUpdatedAt": "2026-12-26T21:58:12.948Z",
     "dates": [
@@ -237,7 +237,7 @@
         "deltaPercentagePoints": 0,
         "direction": "flat",
         "series": [
-          10029745,
+          0,
           7611066,
           12462660,
           15554442,
@@ -275,6 +275,6 @@
   "sourceFreshness": {
     "dataThrough": "2026-12-26",
     "sourceUpdatedAt": "2026-12-26T21:58:12.948Z",
-    "generatedAt": "2026-12-26T21:58:23.880Z"
+    "generatedAt": "2026-12-27T05:55:38.624Z"
   }
 }

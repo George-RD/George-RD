@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-26T21:58:30.443Z",
+  "generatedAt": "2026-12-27T05:55:44.839Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
     "tokscale": "https://tokscale.ai/u/George-RD"
   },
   "range": {
-    "overviewStart": "2025-12-21",
-    "overviewEnd": "2026-12-26",
-    "focusStart": "2026-12-13",
-    "focusEnd": "2026-12-26"
+    "overviewStart": "2025-12-28",
+    "overviewEnd": "2027-01-02",
+    "focusStart": "2026-12-14",
+    "focusEnd": "2026-12-27"
   },
-  "totalContributions": 22453,
+  "totalContributions": 22414,
   "metrics": {
     "activeDays": 14,
     "focusShare": 1,
@@ -19,7 +19,7 @@
       "FIRTH"
     ],
     "focusDays": 14,
-    "streak": 27
+    "streak": 28
   },
   "focus": [
     {
@@ -366,9 +366,9 @@
       "repositories": [
         {
           "name": "firth",
-          "score": 63,
+          "score": 55,
           "commits": 23,
-          "merges": 20,
+          "merges": 16,
           "reviews": 0,
           "share": 1
         }
@@ -454,9 +454,9 @@
       "repositories": [
         {
           "name": "firth",
-          "score": 9,
+          "score": 13,
           "commits": 5,
-          "merges": 2,
+          "merges": 4,
           "reviews": 0,
           "share": 1
         }
@@ -464,16 +464,20 @@
     },
     {
       "date": "2026-12-27",
-      "contributions": 0,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 0
-      },
-      "repositories": []
+      "contributions": 9,
+      "repository": "firth",
+      "event": "merge",
+      "modelFamilies": {},
+      "repositories": [
+        {
+          "name": "firth",
+          "score": 8,
+          "commits": 4,
+          "merges": 2,
+          "reviews": 0,
+          "share": 1
+        }
+      ]
     }
   ]
 }
