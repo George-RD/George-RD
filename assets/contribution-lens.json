@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:24:31.232Z",
+  "generatedAt": "2026-12-28T06:51:08.223Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -8,10 +8,10 @@
   "range": {
     "overviewStart": "2025-12-28",
     "overviewEnd": "2027-01-02",
-    "focusStart": "2026-12-14",
-    "focusEnd": "2026-12-27"
+    "focusStart": "2026-12-15",
+    "focusEnd": "2026-12-28"
   },
-  "totalContributions": 22446,
+  "totalContributions": 22448,
   "metrics": {
     "activeDays": 14,
     "focusShare": 1,
@@ -19,100 +19,9 @@
       "FIRTH"
     ],
     "focusDays": 14,
-    "streak": 28
+    "streak": 22
   },
   "focus": [
-    {
-      "date": "2026-11-30",
-      "contributions": 101,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 15554442
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-12-01",
-      "contributions": 48,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 7225548
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-12-02",
-      "contributions": 111,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 13179409
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-12-03",
-      "contributions": 79,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 10234847
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-12-04",
-      "contributions": 8,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 3170705
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-12-05",
-      "contributions": 11,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 15603268
-      },
-      "repositories": []
-    },
-    {
-      "date": "2026-12-06",
-      "contributions": 13,
-      "repository": null,
-      "event": null,
-      "modelFamilies": {
-        "claude": 0,
-        "gpt": 0,
-        "gemini": 0,
-        "other": 33375860
-      },
-      "repositories": []
-    },
     {
       "date": "2026-12-07",
       "contributions": 62,
@@ -483,6 +392,97 @@
           "share": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "contributions": 2,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 45963
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-12-29",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-12-30",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2026-12-31",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2027-01-01",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2027-01-02",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
+    },
+    {
+      "date": "2027-01-03",
+      "contributions": 0,
+      "repository": null,
+      "event": null,
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 0
+      },
+      "repositories": []
     }
   ]
 }
