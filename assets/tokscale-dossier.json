@@ -1,14 +1,14 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-30T06:42:39.641Z",
+  "generatedAt": "2026-12-30T19:40:15.656Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 263,
+    "rank": 266,
     "totalTokens": 191377179961,
     "totalCost": 74242.8971,
     "activeDays": 292,
-    "submissions": 352,
+    "submissions": 353,
     "sessions": 84783
   },
   "month": {
@@ -122,6 +122,7 @@
     "qwen3-0.6b-mlx@4bit",
     "tencent/hy3:free",
     "tencent/hy3-preview:free",
+    "gpt-6-luna-900k",
     "gpt-6.2-sol",
     "gpt-6.1-terra",
     "qwen3-vl-8b",
@@ -144,7 +145,6 @@
     "deepseek/deepseek-v4-flash:free",
     "gemini-3.6-flash-high",
     "deepseek-v4-flash-0731",
-    "gpt-6-luna-900k",
     "gpt-6-sol-900k",
     "gpt-5.6-sol-900k",
     "glm-4.6",
@@ -160,9 +160,9 @@
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-30T06:42:40.146Z",
+    "generatedAt": "2026-12-30T19:40:16.177Z",
     "dataThrough": "2026-12-30",
-    "sourceUpdatedAt": "2026-12-30T06:08:13.586Z",
+    "sourceUpdatedAt": "2026-12-30T14:09:18.131Z",
     "dates": [
       "2026-12-01",
       "2026-12-02",
@@ -251,10 +251,10 @@
       }
     ]
   },
-  "updatedAt": "2026-12-30T06:08:13.586Z",
+  "updatedAt": "2026-12-30T14:09:18.131Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-30",
-    "sourceUpdatedAt": "2026-12-30T06:08:13.586Z",
-    "generatedAt": "2026-12-30T06:42:40.146Z"
+    "sourceUpdatedAt": "2026-12-30T14:09:18.131Z",
+    "generatedAt": "2026-12-30T19:40:16.177Z"
   }
 }
