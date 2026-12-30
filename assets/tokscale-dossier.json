@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-29T07:18:33.143Z",
+  "generatedAt": "2026-12-30T06:42:39.641Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 259,
-    "totalTokens": 191376999367,
-    "totalCost": 74242.885,
-    "activeDays": 291,
-    "submissions": 349,
-    "sessions": 84779
+    "rank": 263,
+    "totalTokens": 191377179961,
+    "totalCost": 74242.8971,
+    "activeDays": 292,
+    "submissions": 352,
+    "sessions": 84783
   },
   "month": {
-    "totalTokens": 195939202,
-    "totalCost": 3.004400000000001,
+    "totalTokens": 180565354,
+    "totalCost": 2.8043000000000005,
     "activeDays": 30,
     "contributions": 30
   },
@@ -40,11 +40,6 @@
     "gpt-5.4",
     "gpt-5.4-mini",
     "deepseek-v4.1-flash:1017",
-    "grok-4.6",
-    "gpt-5.6-sol",
-    "qwen3.8-27b",
-    "gpt-5.6-terra",
-    "deepseek-v4-flash:0731",
     "kimi-k2.5",
     "kimi-for-coding",
     "k2p6",
@@ -52,6 +47,7 @@
     "claude-haiku-4-5",
     "glm-5.3",
     "gpt-6-luna",
+    "gpt-5.6-sol",
     "gpt-6.1-sol",
     "qwen3.8-max",
     "claude-opus-5-5",
@@ -59,6 +55,7 @@
     "claude-sonnet-5-5",
     "deepseek-v4.1-flash",
     "gpt-5.6-luna",
+    "gpt-5.6-terra",
     "claude-haiku-5-5",
     "google/gemma-3n-e4b",
     "qwen3-4b",
@@ -83,6 +80,8 @@
     "claude-opus-5",
     "gemini-3.6-flash",
     "grok-4.5",
+    "deepseek-v4-flash:0731",
+    "grok-4.6",
     "gemini-3.7-flash",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
     "gpt-6-astra",
@@ -91,7 +90,7 @@
     "grok-4.7",
     "gpt-6-sol",
     "gpt-6-astra-900k",
-    "gpt-5.6-sol-900k",
+    "qwen3.8-27b",
     "dots-studio/dots-3-note-preview:free",
     "glm-5.2:free",
     "gpt-5.3-codex-spark",
@@ -144,27 +143,27 @@
     "anthropic/claude-fable-5",
     "deepseek/deepseek-v4-flash:free",
     "gemini-3.6-flash-high",
+    "deepseek-v4-flash-0731",
     "gpt-6-luna-900k",
     "gpt-6-sol-900k",
+    "gpt-5.6-sol-900k",
     "glm-4.6",
     "glm-4.7",
     "kimi-k3",
-    "deepseek-v4-pro:0813",
-    "deepseek-v4-flash-0731"
+    "deepseek-v4-pro:0813"
   ],
   "topModels": [
     {
       "model": "deepseek-v4.1-flash:1017",
-      "tokens": 195939202,
-      "cost": 3.004552062
+      "tokens": 180565354,
+      "cost": 2.804452242
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-29T07:18:33.600Z",
-    "dataThrough": "2026-12-29",
-    "sourceUpdatedAt": "2026-12-29T06:05:15.744Z",
+    "generatedAt": "2026-12-30T06:42:40.146Z",
+    "dataThrough": "2026-12-30",
+    "sourceUpdatedAt": "2026-12-30T06:08:13.586Z",
     "dates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -193,31 +192,31 @@
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "latestWindow": {
-      "start": "2026-12-23",
-      "end": "2026-12-29",
-      "totalTokens": 1057898
+      "start": "2026-12-24",
+      "end": "2026-12-30",
+      "totalTokens": 1081483
     },
     "previousWindow": {
-      "start": "2026-12-16",
-      "end": "2026-12-22",
-      "totalTokens": 1145742
+      "start": "2026-12-17",
+      "end": "2026-12-23",
+      "totalTokens": 1114931
     },
     "leadingModel": "deepseek-v4.1-flash:1017",
     "fastestRiser": null,
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 1057898,
-        "priorTokens": 1145742,
+        "recentTokens": 1081483,
+        "priorTokens": 1114931,
         "recentShare": 1,
         "priorShare": 1,
         "deltaPercentagePoints": 0,
         "direction": "flat",
         "series": [
-          15554442,
           7225548,
           13179409,
           10234847,
@@ -246,15 +245,16 @@
           207913,
           177278,
           238716,
-          32602
+          200124,
+          13072
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-29T06:05:15.744Z",
+  "updatedAt": "2026-12-30T06:08:13.586Z",
   "sourceFreshness": {
-    "dataThrough": "2026-12-29",
-    "sourceUpdatedAt": "2026-12-29T06:05:15.744Z",
-    "generatedAt": "2026-12-29T07:18:33.600Z"
+    "dataThrough": "2026-12-30",
+    "sourceUpdatedAt": "2026-12-30T06:08:13.586Z",
+    "generatedAt": "2026-12-30T06:42:40.146Z"
   }
 }
