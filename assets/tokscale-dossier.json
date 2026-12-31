@@ -1,19 +1,19 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2026-12-31T06:39:25.980Z",
+  "generatedAt": "2026-12-31T19:57:11.782Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 268,
-    "totalTokens": 191377296597,
-    "totalCost": 74242.9054,
+    "rank": 270,
+    "totalTokens": 191377390355,
+    "totalCost": 74242.9141,
     "activeDays": 292,
-    "submissions": 355,
-    "sessions": 84787
+    "submissions": 356,
+    "sessions": 84790
   },
   "month": {
-    "totalTokens": 173456442,
-    "totalCost": 2.6657,
+    "totalTokens": 173550200,
+    "totalCost": 2.6744,
     "activeDays": 30,
     "contributions": 30
   },
@@ -155,14 +155,14 @@
   "topModels": [
     {
       "model": "deepseek-v4.1-flash:1017",
-      "tokens": 173456442,
-      "cost": 2.6659149719999995
+      "tokens": 173550200,
+      "cost": 2.6745874739999995
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2026-12-31T06:39:26.489Z",
+    "generatedAt": "2026-12-31T19:57:12.216Z",
     "dataThrough": "2026-12-31",
-    "sourceUpdatedAt": "2026-12-31T06:11:14.159Z",
+    "sourceUpdatedAt": "2026-12-31T14:12:13.057Z",
     "dates": [
       "2026-12-02",
       "2026-12-03",
@@ -198,7 +198,7 @@
     "latestWindow": {
       "start": "2026-12-25",
       "end": "2026-12-31",
-      "totalTokens": 1018355
+      "totalTokens": 1112113
     },
     "previousWindow": {
       "start": "2026-12-18",
@@ -210,7 +210,7 @@
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 1018355,
+        "recentTokens": 1112113,
         "priorTokens": 1040465,
         "recentShare": 1,
         "priorShare": 1,
@@ -246,15 +246,15 @@
           238716,
           200124,
           13072,
-          116636
+          210394
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-31T06:11:14.159Z",
+  "updatedAt": "2026-12-31T14:12:13.057Z",
   "sourceFreshness": {
     "dataThrough": "2026-12-31",
-    "sourceUpdatedAt": "2026-12-31T06:11:14.159Z",
-    "generatedAt": "2026-12-31T06:39:26.489Z"
+    "sourceUpdatedAt": "2026-12-31T14:12:13.057Z",
+    "generatedAt": "2026-12-31T19:57:12.216Z"
   }
 }

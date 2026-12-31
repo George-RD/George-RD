@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:39:32.766Z",
+  "generatedAt": "2026-12-31T19:57:19.967Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -11,15 +11,15 @@
     "focusStart": "2026-12-18",
     "focusEnd": "2026-12-31"
   },
-  "totalContributions": 22449,
+  "totalContributions": 22473,
   "metrics": {
-    "activeDays": 11,
+    "activeDays": 12,
     "focusShare": 1,
     "topRepos": [
       "FIRTH"
     ],
     "focusDays": 14,
-    "streak": 0
+    "streak": 1
   },
   "focus": [
     {
@@ -275,9 +275,9 @@
       "repositories": [
         {
           "name": "firth",
-          "score": 45,
+          "score": 31,
           "commits": 23,
-          "merges": 11,
+          "merges": 4,
           "reviews": 0,
           "share": 1
         }
@@ -434,16 +434,25 @@
     },
     {
       "date": "2026-12-31",
-      "contributions": 0,
-      "repository": null,
-      "event": "explore",
+      "contributions": 24,
+      "repository": "firth",
+      "event": "merge",
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
         "gemini": 0,
-        "other": 116636
+        "other": 210394
       },
-      "repositories": []
+      "repositories": [
+        {
+          "name": "firth",
+          "score": 21,
+          "commits": 7,
+          "merges": 7,
+          "reviews": 0,
+          "share": 1
+        }
+      ]
     },
     {
       "date": "2027-01-01",
