@@ -1,21 +1,21 @@
 {
   "source": "https://tokscale.ai/api/users/George-RD",
   "profile": "https://tokscale.ai/u/George-RD",
-  "generatedAt": "2027-01-01T07:06:36.461Z",
+  "generatedAt": "2027-01-01T19:57:55.382Z",
   "username": "George-RD",
   "allTime": {
-    "rank": 273,
-    "totalTokens": 191377390355,
-    "totalCost": 74242.9141,
-    "activeDays": 292,
-    "submissions": 358,
-    "sessions": 84790
+    "rank": 276,
+    "totalTokens": 191377448981,
+    "totalCost": 74242.9195,
+    "activeDays": 293,
+    "submissions": 359,
+    "sessions": 84792
   },
   "month": {
-    "totalTokens": 160370791,
-    "totalCost": 2.532,
-    "activeDays": 29,
-    "contributions": 29
+    "totalTokens": 160429417,
+    "totalCost": 2.5374,
+    "activeDays": 30,
+    "contributions": 30
   },
   "clients": [
     "codex",
@@ -155,16 +155,15 @@
   "topModels": [
     {
       "model": "deepseek-v4.1-flash:1017",
-      "tokens": 160370791,
-      "cost": 2.532237162
+      "tokens": 160429417,
+      "cost": 2.537594838
     }
   ],
   "modelMomentum": {
-    "generatedAt": "2027-01-01T07:06:36.800Z",
-    "dataThrough": "2026-12-31",
-    "sourceUpdatedAt": "2027-01-01T06:14:14.393Z",
+    "generatedAt": "2027-01-01T19:57:55.832Z",
+    "dataThrough": "2027-01-01",
+    "sourceUpdatedAt": "2027-01-01T14:15:15.521Z",
     "dates": [
-      "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
@@ -193,31 +192,31 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "latestWindow": {
-      "start": "2026-12-25",
-      "end": "2026-12-31",
-      "totalTokens": 1112113
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "totalTokens": 1106123
     },
     "previousWindow": {
-      "start": "2026-12-18",
-      "end": "2026-12-24",
-      "totalTokens": 1040465
+      "start": "2026-12-19",
+      "end": "2026-12-25",
+      "totalTokens": 950045
     },
     "leadingModel": "deepseek-v4.1-flash:1017",
     "fastestRiser": null,
     "models": [
       {
         "model": "deepseek-v4.1-flash:1017",
-        "recentTokens": 1112113,
-        "priorTokens": 1040465,
+        "recentTokens": 1106123,
+        "priorTokens": 950045,
         "recentShare": 1,
         "priorShare": 1,
         "deltaPercentagePoints": 0,
         "direction": "flat",
         "series": [
-          0,
           10234847,
           3170705,
           15603268,
@@ -246,15 +245,16 @@
           238716,
           200124,
           13072,
-          210394
+          210394,
+          58626
         ]
       }
     ]
   },
-  "updatedAt": "2027-01-01T06:14:14.393Z",
+  "updatedAt": "2027-01-01T14:15:15.521Z",
   "sourceFreshness": {
-    "dataThrough": "2026-12-31",
-    "sourceUpdatedAt": "2027-01-01T06:14:14.393Z",
-    "generatedAt": "2027-01-01T07:06:36.800Z"
+    "dataThrough": "2027-01-01",
+    "sourceUpdatedAt": "2027-01-01T14:15:15.521Z",
+    "generatedAt": "2027-01-01T19:57:55.832Z"
   }
 }

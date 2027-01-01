@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:06:43.801Z",
+  "generatedAt": "2027-01-01T19:58:03.387Z",
   "username": "George-RD",
   "sources": {
     "github": "https://github.com/George-RD",
@@ -11,7 +11,7 @@
     "focusStart": "2026-12-19",
     "focusEnd": "2027-01-01"
   },
-  "totalContributions": 22477,
+  "totalContributions": 22484,
   "metrics": {
     "activeDays": 12,
     "focusShare": 1,
@@ -265,7 +265,7 @@
       "date": "2026-12-22",
       "contributions": 135,
       "repository": "firth",
-      "event": "merge",
+      "event": null,
       "modelFamilies": {
         "claude": 0,
         "gpt": 0,
@@ -275,9 +275,9 @@
       "repositories": [
         {
           "name": "firth",
-          "score": 29,
+          "score": 23,
           "commits": 23,
-          "merges": 3,
+          "merges": 0,
           "reviews": 0,
           "share": 1
         }
@@ -297,9 +297,9 @@
       "repositories": [
         {
           "name": "firth",
-          "score": 66,
+          "score": 64,
           "commits": 16,
-          "merges": 25,
+          "merges": 24,
           "reviews": 0,
           "share": 1
         }
@@ -456,16 +456,21 @@
     },
     {
       "date": "2027-01-01",
-      "contributions": 3,
+      "contributions": 10,
       "repository": "firth",
       "event": "merge",
-      "modelFamilies": {},
+      "modelFamilies": {
+        "claude": 0,
+        "gpt": 0,
+        "gemini": 0,
+        "other": 58626
+      },
       "repositories": [
         {
           "name": "firth",
-          "score": 3,
-          "commits": 1,
-          "merges": 1,
+          "score": 15,
+          "commits": 5,
+          "merges": 5,
           "reviews": 0,
           "share": 1
         }
